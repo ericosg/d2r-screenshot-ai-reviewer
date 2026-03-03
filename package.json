@@ -1,0 +1,14 @@
+{
+  "name": "d2r-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Diablo II Resurrected - screenshot reader and item tracker",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2"
+  }
+}
