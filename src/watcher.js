@@ -47,7 +47,6 @@ async function processNext() {
     const result = await reviewScreenshot(filename);
     console.log(`[watcher] Review result:\n${result}`);
 
-    // Determine the highest-priority decision for notification
     const decision = parseTopDecision(result);
     await notify(`D2R: ${filename}`, result, decision);
     moveScreenshot(jpgPath, decision);
@@ -55,7 +54,7 @@ async function processNext() {
     const label = path.basename(pngPath);
     console.error(`[watcher] Error reviewing ${label}: ${err.message}`);
     await notify(`D2R Error: ${label}`, `Review failed: ${err.message}`, 'pending');
-    moveScreenshot(pngPath.replace(/\.png$/i, '.jpg'), 'unsure');
+    moveScreenshot(pngPath.replace(/\.png$/i, '.jpg'), 'other');
   }
 
   processing = false;
@@ -72,16 +71,20 @@ function reviewScreenshot(filename) {
       '1. Identify name, quality, all affixes',
       '2. Evaluate for Necromancer and Barbarian',
       '3. Check if it\'s a Larzuk socket candidate',
-      '4. Decide: keep / vendor / trade',
+      '4. Decide: keep / vendor / trade / unsure',
       'Use update_item to record each item.',
-      'Output a summary: ITEM: [name] | QUALITY: [q] | DECISION: [d] | REASON: [one line]',
+      '',
+      'Output rules:',
+      '- For each item: ITEM: [name] | QUALITY: [q] | DECISION: [d] | REASON: [one line]',
+      '- If no item tooltip is visible (gameplay, menus, loading screens): output exactly NO_ITEMS',
+      '- Use "unsure" when you cannot confidently decide between keep and vendor',
     ].join('\n');
 
     const args = [
       '-p', prompt,
       '--mcp-config', mcpConfig,
       '--allowedTools', 'mcp__d2r__get_screenshot,mcp__d2r__update_item,mcp__d2r__get_item_database',
-      '--permission-mode', 'bypassPermissions',
+      '--dangerously-skip-permissions',
       '--model', claudeModel,
       '--output-format', 'text',
       '--max-turns', String(maxTurns),
@@ -115,19 +118,24 @@ function reviewScreenshot(filename) {
 // --- Parse the top decision from Claude's summary output ---
 
 function parseTopDecision(text) {
-  // Priority: keep > trade > vendor
   const lower = text.toLowerCase();
+
+  // Non-item screenshot
+  if (lower.includes('no_items') || lower.includes('no items')) return 'other';
+
+  // Priority: keep > trade > unsure > vendor
   if (lower.includes('decision: keep') || lower.includes('| keep |')) return 'keep';
   if (lower.includes('decision: trade') || lower.includes('| trade |')) return 'trade';
+  if (lower.includes('decision: unsure') || lower.includes('| unsure |')) return 'unsure';
   if (lower.includes('decision: vendor') || lower.includes('| vendor |')) return 'vendor';
-  return 'pending';
+  return 'other';
 }
 
 // --- Move screenshot to subfolder after review ---
 
 function moveScreenshot(filePath, decision) {
-  // Map decision to subfolder; anything unexpected goes to unsure/
-  const folder = ['keep', 'vendor', 'trade'].includes(decision) ? decision : 'unsure';
+  const validFolders = ['keep', 'vendor', 'trade', 'unsure', 'other'];
+  const folder = validFolders.includes(decision) ? decision : 'other';
   const destDir = path.join(capturesDir, folder);
   fs.mkdirSync(destDir, { recursive: true });
   const dest = path.join(destDir, path.basename(filePath));
