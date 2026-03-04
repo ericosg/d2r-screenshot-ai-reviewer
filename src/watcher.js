@@ -8,7 +8,6 @@ import { notify } from './notify.js';
 import { compressScreenshot } from './compress.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const mcpConfig = path.join(__dirname, 'mcp-config.json');
 const LOG_PATH = path.join(__dirname, '..', 'watcher.log');
 
 // --- Logging: mirror console to watcher.log (append, timestamped) ---
@@ -82,8 +81,6 @@ function reviewScreenshot(filename) {
 
     const args = [
       '-p', prompt,
-      '--mcp-config', mcpConfig,
-      '--allowedTools', 'mcp__d2r__get_screenshot,mcp__d2r__update_item,mcp__d2r__get_item_database',
       '--dangerously-skip-permissions',
       '--model', claudeModel,
       '--output-format', 'text',
