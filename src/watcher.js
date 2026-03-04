@@ -1,5 +1,5 @@
 import chokidar from 'chokidar';
-import { spawn } from 'child_process';
+import crossSpawn from 'cross-spawn';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -81,6 +81,7 @@ function reviewScreenshot(filename) {
 
     const args = [
       '-p', prompt,
+      '--mcp-config', path.join(__dirname, 'mcp-config.json'),
       '--dangerously-skip-permissions',
       '--no-session-persistence',
       '--allowedTools', 'mcp__d2r__get_screenshot,mcp__d2r__update_item,mcp__d2r__get_item_database',
@@ -89,10 +90,9 @@ function reviewScreenshot(filename) {
       '--max-turns', String(maxTurns),
     ];
 
-    const child = spawn('claude', args, {
+    const child = crossSpawn('claude', args, {
       stdio: ['ignore', 'pipe', 'pipe'],
-      shell: true,
-      env: { ...process.env, GIT_PAGER: 'cat', PAGER: 'cat' },
+      env: { ...process.env, CLAUDECODE: '', GIT_PAGER: 'cat', PAGER: 'cat' },
     });
 
     let stdout = '';
