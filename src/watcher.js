@@ -9,6 +9,20 @@ import { compressScreenshot } from './compress.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const mcpConfig = path.join(__dirname, 'mcp-config.json');
+const LOG_PATH = path.join(__dirname, '..', 'watcher.log');
+
+// --- Logging: mirror console to watcher.log (append, timestamped) ---
+
+function writeLog(level, args) {
+  const ts = new Date().toISOString().replace('T', ' ').slice(0, 19);
+  const line = `[${ts}] ${args.map(String).join(' ')}\n`;
+  fs.appendFileSync(LOG_PATH, line);
+}
+
+const _log = console.log.bind(console);
+const _err = console.error.bind(console);
+console.log = (...args) => { _log(...args); writeLog('INFO', args); };
+console.error = (...args) => { _err(...args); writeLog('ERROR', args); };
 
 // --- Queue: process one screenshot at a time ---
 const queue = [];
