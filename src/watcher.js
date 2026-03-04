@@ -82,6 +82,7 @@ function reviewScreenshot(filename) {
     const args = [
       '-p', prompt,
       '--dangerously-skip-permissions',
+      '--no-session-persistence',
       '--allowedTools', 'mcp__d2r__get_screenshot,mcp__d2r__update_item,mcp__d2r__get_item_database',
       '--model', claudeModel,
       '--output-format', 'text',
@@ -91,6 +92,7 @@ function reviewScreenshot(filename) {
     const child = spawn('claude', args, {
       stdio: ['ignore', 'pipe', 'pipe'],
       shell: true,
+      env: { ...process.env, GIT_PAGER: 'cat', PAGER: 'cat' },
     });
 
     let stdout = '';
