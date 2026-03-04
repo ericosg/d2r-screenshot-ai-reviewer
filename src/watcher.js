@@ -143,19 +143,20 @@ function moveScreenshot(filePath, decision) {
 console.log(`[watcher] Watching: ${capturesDir}`);
 console.log(`[watcher] Model: ${claudeModel} | Max turns: ${maxTurns}`);
 
-const watcher = chokidar.watch(
-  path.join(capturesDir, 'Diablo II*.png'),
-  {
-    ignoreInitial: true,
-    awaitWriteFinish: {
-      stabilityThreshold: 1500,
-      pollInterval: 200,
-    },
-  }
-);
+const watcher = chokidar.watch(capturesDir, {
+  ignoreInitial: true,
+  depth: 0,
+  awaitWriteFinish: {
+    stabilityThreshold: 1500,
+    pollInterval: 200,
+  },
+});
 
 watcher.on('add', (filePath) => {
-  enqueue(filePath);
+  const filename = path.basename(filePath);
+  if (filename.startsWith('Diablo II') && filename.endsWith('.png')) {
+    enqueue(filePath);
+  }
 });
 
 watcher.on('error', (err) => {
