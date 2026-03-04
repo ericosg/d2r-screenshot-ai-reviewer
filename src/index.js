@@ -29,7 +29,7 @@ function saveJson(filePath, data) {
 }
 
 function isD2RScreenshot(filename) {
-  return filename.startsWith('Diablo II') && filename.endsWith('.png');
+  return filename.startsWith('Diablo II') && (filename.endsWith('.png') || filename.endsWith('.jpg'));
 }
 
 function getScreenshots() {
@@ -183,7 +183,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     return {
       content: [
         { type: 'text', text: `Screenshot: ${filename}` },
-        { type: 'image', data: base64, mimeType: 'image/png' },
+        { type: 'image', data: base64, mimeType: filename.endsWith('.jpg') ? 'image/jpeg' : 'image/png' },
       ],
     };
   }

@@ -1,1 +1,193 @@
-[]
+[
+  {
+    "id": "bone_wand_lower_resist_1",
+    "name": "Bone Wand of Lower Resistance",
+    "quality": "magic",
+    "decision": "keep",
+    "affixes": [
+      "Level 1 Lower Resist (67/67 Charges)",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Utility swap wand for breaking immunities on summoner Necro. No +skills but LR charges are useful.",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_03 PM.png",
+    "updated_at": "2026-03-04T07:20:37.799Z"
+  },
+  {
+    "id": "havoc_veil_horned_helm_1",
+    "name": "Havoc Veil (Horned Helm)",
+    "quality": "rare",
+    "decision": "keep",
+    "affixes": [
+      "Defense: 30",
+      "Required Strength: 45",
+      "Required Level: 42",
+      "+2 to Barbarian Skill Levels",
+      "+1 to Battle Orders (Barbarian Only)",
+      "+1 to Battle Cry (Barbarian Only)",
+      "+1 to Increased Stamina (Barbarian Only)",
+      "+59 to Life",
+      "Lightning Resist +16%",
+      "Poison Resist +9%",
+      "Level 2 Grim Ward (10/75 Charges)",
+      "Repairs 1 durability in 33 seconds"
+    ],
+    "notes": "Solid BO barb helm. Effectively +3 to Battle Orders with good life and some resists. Good budget BO support helm.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_28_20 AM.png",
+    "updated_at": "2026-03-03T11:06:23.665Z"
+  },
+  {
+    "id": "viper_bite_long_sword_1",
+    "name": "Viper Bite (Long Sword)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 17-28",
+      "Required Dexterity: 29",
+      "Required Strength: 45",
+      "Required Level: 40",
+      "Sword Class - Fast Attack Speed",
+      "+13 to Minimum Damage",
+      "+108 to Attack Rating",
+      "Adds 5-105 Lightning Damage",
+      "+9 to Strength",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Mediocre rare, low base damage for level 40, ethereal with no self-repair. Vendor fodder.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_10_05 AM.png",
+    "updated_at": "2026-03-03T11:06:26.065Z"
+  },
+  {
+    "id": "eagle_cord_plated_belt_1",
+    "name": "Eagle Cord (Plated Belt)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+63% Enhanced Defense",
+      "+4 to Life",
+      "Cold Resist +10%",
+      "Attacker Takes Damage of 6",
+      "Defense: 19",
+      "Required Strength: 60",
+      "Required Level: 18"
+    ],
+    "notes": "Weak rare belt. All low-roll affixes, no FCR/FHR/significant life or resists. No value for Necro or Barb. Vendor fodder.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_49 PM.png",
+    "updated_at": "2026-03-03T18:10:30.035Z"
+  },
+  {
+    "id": "war_staff_teleport_1",
+    "name": "War Staff of Teleportation",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 Thunder Storm (Sorc Only)",
+      "Level 1 Teleport (33/33 Charges)",
+      "+50% Damage to Undead"
+    ],
+    "notes": "2H teleport staff, clunky for Necro swap. Better to use 1H wand + shield or shop a better option.",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_27 PM.png",
+    "updated_at": "2026-03-04T07:20:59.433Z"
+  },
+  {
+    "id": "battle_staff_teleport_1",
+    "name": "Battle Staff of Teleportation",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 Energy Shield (Sorc Only)",
+      "+1 Meteor (Sorc Only)",
+      "Level 1 Teleport (33/33 Charges)",
+      "+50% Damage to Undead"
+    ],
+    "notes": "2H teleport staff, same issue as war staff. Vendor if 1H teleport wand is available.",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_31 PM.png",
+    "updated_at": "2026-03-04T07:21:19.621Z"
+  },
+  {
+    "id": "dwarf_star_ring_1",
+    "name": "Dwarf Star",
+    "quality": "unique",
+    "affixes": [
+      "+40 to Life",
+      "+40 Maximum Stamina",
+      "Heal Stamina Plus 15%",
+      "Fire Absorb +15%",
+      "Magic Damage Reduced by 12",
+      "100% Extra Gold from Monsters"
+    ],
+    "decision": "keep",
+    "notes": "Fire Absorb 15% excellent for Necro vs Diablo/fire areas. Magic Damage Reduced by 12 is solid. In shared stash.",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_59 PM.jpg",
+    "updated_at": "2026-03-04T07:35:03.662Z"
+  },
+  {
+    "id": "cruel_horn_hunters_bow_1",
+    "name": "Cruel Horn (Hunter's Bow)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+10% IAS",
+      "+4 Min Damage",
+      "+94 AR",
+      "+89% Damage to Undead",
+      "+102 AR vs Undead",
+      "Lightning Resist +7%"
+    ],
+    "notes": "Low-level bow, neither Necro nor Barb uses bows. Vendor for gold.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_27 AM.png",
+    "updated_at": "2026-03-04T07:22:08.554Z"
+  },
+  {
+    "id": "fiend_harp_heavy_crossbow_1",
+    "name": "Fiend Harp (Heavy Crossbow)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+70% Enhanced Damage",
+      "+2 Max Damage",
+      "+73 AR",
+      "Lightning Resist +10%"
+    ],
+    "notes": "Low-level crossbow, no use for Necro or Barb. Vendor for gold.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_36 AM.png",
+    "updated_at": "2026-03-04T07:22:29.789Z"
+  },
+  {
+    "id": "superior_zombie_head_1",
+    "name": "Superior Zombie Head",
+    "quality": "magic",
+    "affixes": [
+      "Superior quality (Increase Maximum Durability 13%)",
+      "+3 to Poison Nova (Necromancer Only)",
+      "+3 to Summon Resist (Necromancer Only)",
+      "+1 to Bone Prison (Necromancer Only)",
+      "Adds 25-50 poison damage over 4 seconds",
+      "Chance to Block: 25%",
+      "Required Level: 30"
+    ],
+    "decision": "keep",
+    "notes": "+3 Poison Nova + +3 Summon Resist = 6 skill points on one head. Excellent for Poison Summoner Necro. Superior base. In personal stash.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_41 PM.jpg",
+    "updated_at": "2026-03-04T07:35:06.490Z"
+  },
+  {
+    "id": "blood_mark_gargoyle_head_1",
+    "name": "Blood Mark",
+    "quality": "magic",
+    "affixes": [
+      "+2 to Decrepify (Necromancer Only)",
+      "Adds 13-28 poison damage over 4 seconds",
+      "+49% Enhanced Defense",
+      "Fire Resist +10%",
+      "Attacker Takes Damage of 3",
+      "Level 3 Poison Dagger (73/82 Charges)",
+      "Poison Length Reduced by 25%",
+      "Requirements -30%",
+      "Required Level: 24"
+    ],
+    "decision": "vendor",
+    "notes": "+2 Decrepify is nice but it's a low-level Gargoyle Head. Poison Dagger charges are minor utility. Outclassed by the Superior Zombie Head.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_35 PM.jpg",
+    "updated_at": "2026-03-04T07:35:10.670Z"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "d2r": {
+      "command": "node",
+      "args": ["C:/sandbox/d2r-mcp/src/index.js"]
+    }
+  }
+}
