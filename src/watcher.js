@@ -80,7 +80,8 @@ function reviewScreenshot(filename) {
     const args = [
       '-p', prompt,
       '--mcp-config', mcpConfig,
-      '--allowedTools', 'mcp__d2r__get_screenshot', 'mcp__d2r__update_item', 'mcp__d2r__get_item_database',
+      '--allowedTools', 'mcp__d2r__get_screenshot,mcp__d2r__update_item,mcp__d2r__get_item_database',
+      '--permission-mode', 'bypassPermissions',
       '--model', claudeModel,
       '--output-format', 'text',
       '--max-turns', String(maxTurns),
