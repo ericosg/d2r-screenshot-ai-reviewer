@@ -1,5 +1,6 @@
 import chokidar from 'chokidar';
 import { spawn } from 'child_process';
+import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { capturesDir, claudeModel, maxTurns } from './config.js';
@@ -35,10 +36,12 @@ async function processNext() {
     // Determine the highest-priority decision for notification
     const decision = parseTopDecision(result);
     await notify(`D2R: ${filename}`, result, decision);
+    moveScreenshot(jpgPath, decision);
   } catch (err) {
     const label = path.basename(pngPath);
     console.error(`[watcher] Error reviewing ${label}: ${err.message}`);
     await notify(`D2R Error: ${label}`, `Review failed: ${err.message}`, 'pending');
+    moveScreenshot(pngPath.replace(/\.png$/i, '.jpg'), 'unsure');
   }
 
   processing = false;
@@ -103,6 +106,22 @@ function parseTopDecision(text) {
   if (lower.includes('decision: trade') || lower.includes('| trade |')) return 'trade';
   if (lower.includes('decision: vendor') || lower.includes('| vendor |')) return 'vendor';
   return 'pending';
+}
+
+// --- Move screenshot to subfolder after review ---
+
+function moveScreenshot(filePath, decision) {
+  // Map decision to subfolder; anything unexpected goes to unsure/
+  const folder = ['keep', 'vendor', 'trade'].includes(decision) ? decision : 'unsure';
+  const destDir = path.join(capturesDir, folder);
+  fs.mkdirSync(destDir, { recursive: true });
+  const dest = path.join(destDir, path.basename(filePath));
+  try {
+    fs.renameSync(filePath, dest);
+    console.log(`[watcher] Moved → ${folder}/${path.basename(filePath)}`);
+  } catch (err) {
+    console.error(`[watcher] Failed to move file: ${err.message}`);
+  }
 }
 
 // --- Start watching ---
