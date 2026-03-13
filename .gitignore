@@ -1,5 +1,17 @@
+# Dependencies
 node_modules/
-data/state.json
-.env
+
+# Personal data — item database and watcher state
+data/
+
+# Logs
 *.log
-*.tmp
+
+# Local environment config (copy .env.example → .env)
+.env
+
+# MCP server config (has private IP for Traderie server — copy mcp-config.example.json → src/mcp-config.json)
+src/mcp-config.json
+
+# Personal research / price notes
+docs/

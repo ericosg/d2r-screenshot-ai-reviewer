@@ -20,6 +20,6 @@ if (fs.existsSync(envPath)) {
 }
 
 export const ntfyTopic = env.NTFY_TOPIC || '';
-export const capturesDir = env.CAPTURES_DIR || 'C:/Users/eric/Videos/Captures';
-export const claudeModel = env.CLAUDE_MODEL || 'sonnet';
+export const capturesDir = env.CAPTURES_DIR || '';
+export const claudeModel = env.CLAUDE_MODEL || 'opus';
 export const maxTurns = parseInt(env.MAX_TURNS, 10) || 10;

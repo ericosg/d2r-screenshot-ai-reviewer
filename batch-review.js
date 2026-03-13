@@ -5,10 +5,11 @@ import { fileURLToPath } from 'url';
 import { buildReviewPrompt } from './src/prompt.js';
 import { notify } from './src/notify.js';
 import { log } from './src/log.js';
+import { capturesDir, claudeModel, maxTurns } from './src/config.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const mcpConfig = path.join(__dirname, 'src', 'mcp-config.json');
-const CAPTURES = 'C:/Users/eric/Videos/Captures';
+const CAPTURES = capturesDir;
 const VALID_ACTIONS = ['keep', 'vendor', 'trade', 'unsure', 'other'];
 
 // Gather all D2R images
@@ -28,7 +29,7 @@ const jpgFiles = fs.readdirSync(CAPTURES).filter(
   f => f.startsWith('Diablo II') && f.endsWith('.jpg')
 );
 
-log.banner(CAPTURES, 'sonnet', 10);
+log.banner(CAPTURES, claudeModel, maxTurns);
 log.info(`Found ${jpgFiles.length} screenshots to process`);
 log.sep();
 
@@ -72,9 +73,9 @@ function runClaude(prompt) {
       '--dangerously-skip-permissions',
       '--no-session-persistence',
       '--allowedTools', 'mcp__d2r__get_screenshot,mcp__d2r__update_item,mcp__d2r__get_item_database,mcp__traderie__search_listings,mcp__traderie__get_item_price_history',
-      '--model', 'sonnet',
+      '--model', claudeModel,
       '--output-format', 'text',
-      '--max-turns', '10',
+      '--max-turns', String(maxTurns),
     ];
 
     const child = crossSpawn('claude', args, {

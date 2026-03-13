@@ -7,10 +7,11 @@ import {
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { capturesDir } from './config.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const SCREENSHOTS_DIR = 'C:/Users/eric/Videos/Captures';
+const SCREENSHOTS_DIR = capturesDir;
 const DB_PATH = path.join(__dirname, '..', 'data', 'items.json');
 const STATE_PATH = path.join(__dirname, '..', 'data', 'state.json');
 

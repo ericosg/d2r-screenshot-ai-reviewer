@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "d2r": {
+      "command": "node",
+      "args": [
+        "C:/sandbox/d2r-mcp/src/index.js"
+      ]
+    },
+    "traderie": {
+      "type": "sse",
+      "url": "http://YOUR_TRADERIE_SERVER_IP:3099/sse",
+      "_note": "Optional — remove this block if you do not have a Traderie MCP server"
+    }
+  }
+}
