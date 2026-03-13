@@ -184,6 +184,95 @@ This project targets the current patch. Key additions relevant to item review:
 - **New endgame**: Colossal Ancients (5 statues from terrorized act bosses)
 - **QoL**: Loot filters, stackable gem/rune stash tabs, choosable terror zones
 
+## Running `claude -p` as a Subprocess
+
+This project drives Claude non-interactively from Node.js using `claude -p` (print mode). The pattern is reusable for any automation that needs Claude to process something and return structured output. Here is everything we learned getting it working reliably.
+
+### The full invocation
+
+```js
+import crossSpawn from 'cross-spawn';
+
+const child = crossSpawn('claude', [
+  '-p', prompt,
+  '--mcp-config', '/path/to/mcp-config.json',
+  '--dangerously-skip-permissions',
+  '--no-session-persistence',
+  '--allowedTools', 'mcp__yourserver__tool1,mcp__yourserver__tool2',
+  '--model', 'claude-opus-4-6',
+  '--output-format', 'text',
+  '--max-turns', '10',
+], {
+  stdio: ['ignore', 'pipe', 'pipe'],
+  env: { ...process.env, CLAUDECODE: '', GIT_PAGER: 'cat', PAGER: 'cat' },
+});
+```
+
+### Why each flag and env var is needed
+
+**`-p <prompt>`**
+Print mode — Claude runs non-interactively, processes the prompt, writes output to stdout, and exits. No conversation loop, no UI.
+
+**`--dangerously-skip-permissions`**
+In interactive mode, Claude prompts the user to approve each tool call ("Allow mcp__d2r__get_screenshot?"). In a subprocess there is no user to approve anything, so the process hangs forever. This flag auto-approves all tool calls.
+
+It sounds scary, but it is safe when combined with `--allowedTools` — that flag is the actual security boundary.
+
+**`--allowedTools <comma-separated list>`**
+Whitelists exactly which tools the subprocess can call. Claude will refuse to use any tool not on this list, even with `--dangerously-skip-permissions`. Keep this list as narrow as possible — only the tools the subprocess genuinely needs.
+
+Example: `mcp__d2r__get_screenshot,mcp__d2r__update_item`
+
+**`--mcp-config <path>`**
+Points to a JSON file defining which MCP servers to connect to for this subprocess. Separate from Claude Code's global MCP config — the subprocess gets its own isolated set of tools. See `src/mcp-config.example.json`.
+
+**`--no-session-persistence`**
+Prevents the subprocess from reading or writing Claude Code session state. Without this, each subprocess would try to continue the last interactive session, which produces wrong results and can cause conflicts when multiple subprocesses run.
+
+**`--output-format text`**
+Makes Claude write plain text to stdout. Without this, output may include ANSI formatting or structured wrappers that interfere with parsing.
+
+**`--max-turns <n>`**
+Caps the number of agentic turns (prompt → tool call → result → ...). Prevents runaway loops if Claude gets confused. 10 is enough for a screenshot review that may need a Traderie price lookup.
+
+**`--model <model-id>`**
+Explicitly set the model. Do not rely on the default — it can change. Use the full model ID or short alias (`opus`, `sonnet`). For vision tasks, `opus` is significantly more accurate than `sonnet`.
+
+**`CLAUDECODE: ''` in env**
+Claude Code sets a `CLAUDECODE` environment variable on itself. When the child process inherits this, it detects that it is running inside another Claude Code session and rejects the call. Blanking it in the spawned env (while still spreading `...process.env` so PATH etc. are inherited) prevents this detection.
+
+**`GIT_PAGER: 'cat'` and `PAGER: 'cat'`**
+Prevents git or any pager-aware tool from launching an interactive pager (less, more) if Claude happens to run a command that triggers one. Without this, a pager can hang the subprocess indefinitely.
+
+**`cross-spawn` instead of `child_process.spawn`**
+On Windows, the built-in `spawn` does not correctly quote arguments that contain spaces or special characters — the long prompt string will be mangled. `cross-spawn` is a drop-in replacement that handles Windows argument escaping correctly. On Linux/Mac it behaves identically to the built-in.
+
+### Structured output pattern
+
+Instruct Claude in the prompt to return **only** a JSON array — no markdown, no explanation. Then parse defensively with multiple fallbacks, because Claude will occasionally:
+- Wrap output in triple-backtick code fences (strip them before parsing)
+- Add `**bold**` markdown to item names (strip `*` before regex matching)
+- Return prose instead of JSON when confused (prose fallback)
+
+```js
+function tryParseJson(text) {
+  let cleaned = text.replace(/```json?\s*/g, '').replace(/```\s*/g, '').trim();
+  const start = cleaned.indexOf('[');
+  const end = cleaned.lastIndexOf(']');
+  if (start === -1 || end === -1) return null;
+  try {
+    const arr = JSON.parse(cleaned.slice(start, end + 1));
+    return Array.isArray(arr) && arr.length > 0 ? arr : null;
+  } catch { return null; }
+}
+```
+
+### CLAUDE.md for the subprocess
+
+Place a `CLAUDE.md` file in the directory where you invoke `claude -p` (or in an ancestor directory). Claude reads this file at the start of every session. Use it to encode domain knowledge, output format rules, and known pitfalls so the subprocess stays accurate across invocations without you needing to stuff everything into the prompt.
+
+In this project, `CLAUDE.md` holds: game context, item quality color guide, base tier reference, confirmed prices, and a lessons-learned section. The prompt stays focused on the task; the CLAUDE.md holds the background knowledge.
+
 ## Lessons Learned / Known Issues
 
 Hard-won fixes baked into the current codebase:

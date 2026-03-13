@@ -3,8 +3,9 @@
     "d2r": {
       "command": "node",
       "args": [
-        "C:/sandbox/d2r-mcp/src/index.js"
-      ]
+        "/absolute/path/to/d2r-mcp/src/index.js"
+      ],
+      "_note": "Replace with the absolute path to src/index.js on your machine"
     },
     "traderie": {
       "type": "sse",
