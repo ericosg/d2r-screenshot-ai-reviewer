@@ -1,107 +1,329 @@
 [
   {
-    "id": "bone_wand_lower_resist_1",
-    "name": "Bone Wand of Lower Resistance",
-    "quality": "magic",
-    "decision": "keep",
+    "id": "milabregas_orb_kite_shield_1",
+    "name": "Milabrega's Orb",
+    "quality": "set",
+    "decision": "vendor",
     "affixes": [
-      "Level 1 Lower Resist (67/67 Charges)",
-      "+50% Damage to Undead"
+      "+25 Defense",
+      "20% Better Chance of Getting Magic Items",
+      "Chance to Block: 28%",
+      "Defense: 44",
+      "Required Strength: 47",
+      "Required Level: 17"
     ],
-    "notes": "Utility swap wand for breaking immunities on summoner Necro. No +skills but LR charges are useful.",
-    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_03 PM.png",
-    "updated_at": "2026-03-04T07:20:37.799Z"
+    "notes": "Part of Milabrega's Regalia set. Low-level set (rlvl 17), weak for endgame. No sockets. Necro uses Spirit/Homunculus; Barb rarely shields. 20% MF is modest but item has no endgame value.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_52_56 PM.jpg",
+    "updated_at": "2026-03-04T13:06:09.478Z"
   },
   {
-    "id": "havoc_veil_horned_helm_1",
-    "name": "Havoc Veil (Horned Helm)",
-    "quality": "rare",
-    "decision": "keep",
-    "affixes": [
-      "Defense: 30",
-      "Required Strength: 45",
-      "Required Level: 42",
-      "+2 to Barbarian Skill Levels",
-      "+1 to Battle Orders (Barbarian Only)",
-      "+1 to Battle Cry (Barbarian Only)",
-      "+1 to Increased Stamina (Barbarian Only)",
-      "+59 to Life",
-      "Lightning Resist +16%",
-      "Poison Resist +9%",
-      "Level 2 Grim Ward (10/75 Charges)",
-      "Repairs 1 durability in 33 seconds"
-    ],
-    "notes": "Solid BO barb helm. Effectively +3 to Battle Orders with good life and some resists. Good budget BO support helm.",
-    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_28_20 AM.png",
-    "updated_at": "2026-03-03T11:06:23.665Z"
-  },
-  {
-    "id": "viper_bite_long_sword_1",
-    "name": "Viper Bite (Long Sword)",
+    "id": "soul_carapace_breast_plate_1",
+    "name": "Soul Carapace",
     "quality": "rare",
     "decision": "vendor",
     "affixes": [
-      "One-Hand Damage: 17-28",
-      "Required Dexterity: 29",
-      "Required Strength: 45",
-      "Required Level: 40",
-      "Sword Class - Fast Attack Speed",
-      "+13 to Minimum Damage",
-      "+108 to Attack Rating",
-      "Adds 5-105 Lightning Damage",
-      "+9 to Strength",
-      "Ethereal (Cannot be Repaired)"
+      "Defense: 101",
+      "+47% Enhanced Defense",
+      "+3 to Strength",
+      "14% Chance to cast level 5 Charged Bolt when struck",
+      "Lightning Resist +13%",
+      "Fire Resist +17%",
+      "Required Strength: 30",
+      "Required Level: 19"
     ],
-    "notes": "Mediocre rare, low base damage for level 40, ethereal with no self-repair. Vendor fodder.",
-    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_10_05 AM.png",
-    "updated_at": "2026-03-03T11:06:26.065Z"
+    "notes": "Breast Plate rare. Low defense, weak resists, proc not useful. Poor for Necro or Barb at any meaningful stage.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_22 PM.jpg",
+    "updated_at": "2026-03-04T13:06:43.791Z"
+  },
+  {
+    "id": "arctic_horn_short_war_bow_1",
+    "name": "Arctic Horn",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "+50% Enhanced Damage",
+      "20% Bonus to Attack Rating",
+      "Part of Arctic Gear set"
+    ],
+    "notes": "Short War Bow. Req Dex 55, Str 35, Lvl 2. Low-level set item. Bows unusable by Necro or Barb. No value for current characters.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_24 PM.jpg",
+    "updated_at": "2026-03-04T13:07:04.977Z"
+  },
+  {
+    "id": "skull_wrap_ring_mail_1",
+    "name": "Skull Wrap",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "12% Chance to cast level 4 Charged Bolt when struck",
+      "+50% Enhanced Defense",
+      "+50 to Life",
+      "Lightning Resist +24%",
+      "Attacker Takes Damage of 8"
+    ],
+    "notes": "Tancred's Battlegear set piece. Normal-difficulty set — worthless in non-ladder economy.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_39_43 AM.jpg",
+    "updated_at": "2026-03-07T05:40:08.587Z"
+  },
+  {
+    "id": "spirit_jack_ancient_armor_1",
+    "name": "Spirit Jack",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 220",
+      "Durability: 36 of 60",
+      "Required Strength: 100",
+      "Required Level: 13",
+      "+10% Faster Hit Recovery",
+      "+2 to Dexterity",
+      "Fire Resist +14%",
+      "Poison Length Reduced by 50%"
+    ],
+    "notes": "Ancient Armor base. Magic item so not a runeword candidate. Affixes are weak — low FHR, tiny dex, modest fire resist. Not useful for Necro or Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_28 PM.jpg",
+    "updated_at": "2026-03-04T13:07:44.372Z"
+  },
+  {
+    "id": "storm_shell_unraveller_head_1",
+    "name": "Storm Shell",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Adds 2-7 poison damage over 3 seconds",
+      "+1 to Bone Spear (Necromancer Only)",
+      "+49% Enhanced Defense",
+      "Fire Resist +10%",
+      "Attacker Takes Damage of 3",
+      "Level 2 Dim Vision (75/75 Charges)",
+      "Defense: 16",
+      "Chance to Block: 28%",
+      "Required Level: 18",
+      "Necromancer Only"
+    ],
+    "notes": "Unraveller Head, Necromancer only. +1 Bone Spear is decent for leveling but low ilvl/defense makes this a weak endgame piece. Barbarian cannot use.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_33 PM.jpg",
+    "updated_at": "2026-03-04T13:08:09.790Z"
+  },
+  {
+    "id": "blood_mark_gargoyle_head_1",
+    "name": "Blood Mark",
+    "quality": "rare",
+    "decision": "keep",
+    "affixes": [
+      "Defense: 21",
+      "Chance to Block: 30%",
+      "Necromancer Only",
+      "Required Strength: 14",
+      "Required Level: 24",
+      "Adds 13-28 poison damage over 4 seconds",
+      "+2 to Decrepify (Necromancer Only)",
+      "+24% Enhanced Defense",
+      "Poison Length Reduced by 25%",
+      "Level 3 Poison Dagger (73/82 Charges)",
+      "Requirements -30%"
+    ],
+    "notes": "+2 Decrepify is strong for curse Necro. Requirements -30% is bonus utility. Necromancer Only item (shrunken head). Larzuk would add 1 socket — could hold Um for resists.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_35 PM.jpg",
+    "updated_at": "2026-03-04T13:08:37.841Z"
+  },
+  {
+    "id": "blood_cowl_mask_1",
+    "name": "Blood Cowl",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 42",
+      "5% Chance to cast level 3 Frost Nova when struck",
+      "+10% Faster Hit Recovery",
+      "+52% Enhanced Defense",
+      "Cold Resist +8%",
+      "Lightning Resist +8%",
+      "Repairs 1 durability in 20 seconds"
+    ],
+    "notes": "Unique Mask, req level 18 (normal base). Low-level unique, no demand on Traderie (0 listings). Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_41_59 AM.jpg",
+    "updated_at": "2026-03-07T05:42:37.921Z"
+  },
+  {
+    "id": "gale_carapace_gothic_plate_1",
+    "name": "Gale Carapace",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 171",
+      "+26% Enhanced Defense",
+      "+17% Faster Hit Recovery",
+      "5% Chance to cast level 3 Frost Nova when struck",
+      "Lightning Resist +14%",
+      "Fire Resist +17%",
+      "Poison Length Reduced by 50%"
+    ],
+    "notes": "Gothic Plate, Required Level 13. No +skills, low-level rare armor with mediocre mods. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_37_21 AM.jpg",
+    "updated_at": "2026-03-07T05:38:13.439Z"
+  },
+  {
+    "id": "superior_zombie_head_1",
+    "name": "Superior Zombie Head",
+    "quality": "magic",
+    "decision": "keep",
+    "affixes": [
+      "Defense: 4",
+      "Chance to Block: 25%",
+      "Durability: 22 of 22",
+      "Necromancer Only",
+      "Required Strength: 14",
+      "Required Level: 30",
+      "Adds 25-50 poison damage over 4 seconds",
+      "+3 to Poison Nova (Necromancer Only)",
+      "+3 to Summon Resist (Necromancer Only)",
+      "+1 to Bone Prison (Necromancer Only)",
+      "Increase Maximum Durability 13%"
+    ],
+    "notes": "+3 Poison Nova is excellent for a Poison Nova Necro build. Larzuk socket candidate (would add 1 socket — consider Um for resists or Ist for MF). Barbarian cannot use.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_41 PM.jpg",
+    "updated_at": "2026-03-04T13:10:29.063Z"
+  },
+  {
+    "id": "shadow_shield_demon_head_1",
+    "name": "Shadow Shield",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 17",
+      "Chance to Block: 32%",
+      "Necromancer Only",
+      "Required Strength: 20",
+      "Required Level: 18",
+      "Adds 2-7 poison damage over 3 seconds",
+      "+6 to Mana",
+      "Attacker Takes Damage of 4",
+      "Requirements -20%"
+    ],
+    "notes": "Unique Demon Head (Necromancer Only). Low-level rlvl18 unique with weak affixes. Necro can use but stats are not endgame relevant. Barb cannot equip. No sockets visible; Larzuk would give 1 socket but not worth it given poor stats.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_42 PM.jpg",
+    "updated_at": "2026-03-04T13:10:57.117Z"
   },
   {
     "id": "eagle_cord_plated_belt_1",
-    "name": "Eagle Cord (Plated Belt)",
-    "quality": "rare",
-    "decision": "vendor",
-    "affixes": [
-      "+63% Enhanced Defense",
-      "+4 to Life",
-      "Cold Resist +10%",
-      "Attacker Takes Damage of 6",
-      "Defense: 19",
-      "Required Strength: 60",
-      "Required Level: 18"
-    ],
-    "notes": "Weak rare belt. All low-roll affixes, no FCR/FHR/significant life or resists. No value for Necro or Barb. Vendor fodder.",
-    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_49 PM.png",
-    "updated_at": "2026-03-03T18:10:30.035Z"
-  },
-  {
-    "id": "war_staff_teleport_1",
-    "name": "War Staff of Teleportation",
+    "name": "Eagle Cord",
     "quality": "magic",
     "decision": "vendor",
     "affixes": [
-      "+1 Thunder Storm (Sorc Only)",
-      "Level 1 Teleport (33/33 Charges)",
-      "+50% Damage to Undead"
+      "Defense: 19",
+      "Belt Size: +12 Slots",
+      "Durability: 23 of 24",
+      "Required Strength: 60",
+      "Required Level: 18",
+      "+63% Enhanced Defense",
+      "+4 to Life",
+      "Cold Resist +10%",
+      "Attacker Takes Damage of 6"
     ],
-    "notes": "2H teleport staff, clunky for Necro swap. Better to use 1H wand + shield or shop a better option.",
-    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_27 PM.png",
-    "updated_at": "2026-03-04T07:20:59.433Z"
+    "notes": "Magic Plated Belt. Weak affixes — low life, minimal resist, no class-specific value for Necro or Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_49 PM.jpg",
+    "updated_at": "2026-03-04T13:11:13.125Z"
   },
   {
-    "id": "battle_staff_teleport_1",
+    "id": "isenharts_case_bp_1",
+    "name": "Isenhart's Case",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "+40 Defense",
+      "Magic Damage Reduced by 2",
+      "Defense: 107",
+      "Required Strength: 30",
+      "Required Level: 8"
+    ],
+    "notes": "Part of Isenhart's Armory set (low-level, req lvl 8). No sockets. No value for endgame Necro or Barb. No Larzuk candidate.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 10_49_14 AM.jpg",
+    "updated_at": "2026-03-04T13:11:50.435Z"
+  },
+  {
+    "id": "battle_staff_of_teleportation_malah_1",
     "name": "Battle Staff of Teleportation",
     "quality": "magic",
     "decision": "vendor",
     "affixes": [
-      "+1 Energy Shield (Sorc Only)",
-      "+1 Meteor (Sorc Only)",
+      "+1 to Energy Shield (Sorceress Only)",
+      "+1 to Meteor (Sorceress Only)",
+      "Level 1 Teleport (33/33 Charges)",
+      "+50% Damage to Undead",
+      "Two-Hand Damage: 6-13",
+      "Required Level: 24"
+    ],
+    "notes": "Shop item from Malah. Teleport charges have niche utility for any class mobility, but Sorceress-only skill bonuses make this a skip for Necro/Barb. Not a Larzuk candidate.",
+    "source_screenshot": "Diablo II_ Resurrected 23_02_2026 8_32_29 PM.jpg",
+    "updated_at": "2026-03-04T13:12:43.289Z"
+  },
+  {
+    "id": "bone_wand_of_lower_resistance_1",
+    "name": "Bone Wand of Lower Resistance",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 3 to 7",
+      "Durability: 15 of 15",
+      "Required Level: 30",
+      "Staff Class - Very Fast Attack Speed",
+      "Level 1 Lower Resist (67/67 Charges)",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Lower Resist charges wand. Necro can use LR charges but only 67/67 at lvl 1 — very weak. Not worth keeping over a proper LR wand with higher level charges. No sockets possible on magic items via Larzuk.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_28_42 AM.jpg",
+    "updated_at": "2026-03-04T13:20:27.407Z"
+  },
+  {
+    "id": "bone_wand_lower_resist_1",
+    "name": "Bone Wand of Lower Resistance",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 3 to 7",
+      "Durability: 15 of 15",
+      "Required Level: 30",
+      "Staff Class - Very Fast Attack Speed",
+      "Level 1 Lower Resist (67/67 Charges)",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Charges wand with no +skills. Level 1 Lower Resist is weak. Only minor swap utility. Not worth keeping over a +skills necro wand.",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_03 PM.jpg",
+    "updated_at": "2026-03-04T13:13:55.077Z"
+  },
+  {
+    "id": "war_staff_of_teleportation_1",
+    "name": "War Staff of Teleportation",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 12 to 28",
+      "Durability: 50 of 50",
+      "Required Level: 24",
+      "Staff Class - Slow Attack Speed",
+      "+1 to Thunder Storm (Sorceress Only)",
       "Level 1 Teleport (33/33 Charges)",
       "+50% Damage to Undead"
     ],
-    "notes": "2H teleport staff, same issue as war staff. Vendor if 1H teleport wand is available.",
-    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_31 PM.png",
-    "updated_at": "2026-03-04T07:21:19.621Z"
+    "notes": "Sorceress-only skill bonus, Teleport charges useful but not for Necro/Barb. Low damage, no relevant mods for either class. Not a Larzuk candidate (magic item).",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_27 PM.jpg",
+    "updated_at": "2026-03-04T13:14:11.773Z"
+  },
+  {
+    "id": "battle_staff_of_teleportation_1",
+    "name": "Battle Staff of Teleportation",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Energy Shield (Sorceress Only)",
+      "+1 to Meteor (Sorceress Only)",
+      "Level 1 Teleport (33/33 Charges)",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Two-Hand Damage 6-13, Durability 40/40, Req Level 24. Sorceress-only skills, useless for Necro/Barb. Teleport charges are low-level and not worth keeping.",
+    "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_31 PM.jpg",
+    "updated_at": "2026-03-04T13:14:27.908Z"
   },
   {
     "id": "dwarf_star_ring_1",
@@ -115,79 +337,2305 @@
       "Magic Damage Reduced by 12",
       "100% Extra Gold from Monsters"
     ],
-    "decision": "keep",
-    "notes": "Fire Absorb 15% excellent for Necro vs Diablo/fire areas. Magic Damage Reduced by 12 is solid. In shared stash.",
+    "decision": "trade",
+    "notes": "Req Level 45. Fire absorb + MDR have niche value for Diablo/Ubers. Worth a few pgems on Traderie.",
     "source_screenshot": "Diablo II_ Resurrected 25_02_2026 2_27_59 PM.jpg",
-    "updated_at": "2026-03-04T07:35:03.662Z"
+    "updated_at": "2026-03-04T13:14:51.018Z"
   },
   {
     "id": "cruel_horn_hunters_bow_1",
-    "name": "Cruel Horn (Hunter's Bow)",
+    "name": "Cruel Horn",
     "quality": "rare",
     "decision": "vendor",
     "affixes": [
-      "+10% IAS",
-      "+4 Min Damage",
-      "+94 AR",
+      "+10% Increased Attack Speed",
+      "+4 to Minimum Damage",
+      "+94 to Attack Rating",
       "+89% Damage to Undead",
-      "+102 AR vs Undead",
+      "+102 to Attack Rating against Undead",
       "Lightning Resist +7%"
     ],
-    "notes": "Low-level bow, neither Necro nor Barb uses bows. Vendor for gold.",
-    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_27 AM.png",
-    "updated_at": "2026-03-04T07:22:08.554Z"
+    "notes": "Hunter's Bow, 2H Damage 6-8, Req Dex 28, Req Level 12, Fast Attack Speed. Low-level rare bow. Necro and Barb cannot use bows. Not worth Larzuk socket (low base, no endgame runeword value). Sell value 1596.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_27 AM.jpg",
+    "updated_at": "2026-03-04T13:15:15.591Z"
   },
   {
     "id": "fiend_harp_heavy_crossbow_1",
-    "name": "Fiend Harp (Heavy Crossbow)",
-    "quality": "rare",
+    "name": "Fiend Harp",
+    "quality": "magic",
     "decision": "vendor",
     "affixes": [
       "+70% Enhanced Damage",
-      "+2 Max Damage",
-      "+73 AR",
+      "+2 to Maximum Damage",
+      "+73 to Attack Rating",
       "Lightning Resist +10%"
     ],
-    "notes": "Low-level crossbow, no use for Necro or Barb. Vendor for gold.",
-    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_36 AM.png",
-    "updated_at": "2026-03-04T07:22:29.789Z"
+    "notes": "Heavy Crossbow, Two-Hand Damage 23-46, Req Dex 40 / Str 60, ilvl 19, Slow Attack Speed. Useless for Necro and Barb. Not worth Larzuk socket — crossbow base has no runeword value for these classes.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_36 AM.jpg",
+    "updated_at": "2026-03-04T13:15:41.198Z"
   },
   {
-    "id": "superior_zombie_head_1",
-    "name": "Superior Zombie Head",
+    "id": "skull_flight_heavy_crossbow_1",
+    "name": "Skull Flight Heavy Crossbow",
     "quality": "magic",
+    "decision": "vendor",
     "affixes": [
-      "Superior quality (Increase Maximum Durability 13%)",
-      "+3 to Poison Nova (Necromancer Only)",
-      "+3 to Summon Resist (Necromancer Only)",
-      "+1 to Bone Prison (Necromancer Only)",
-      "Adds 25-50 poison damage over 4 seconds",
-      "Chance to Block: 25%",
-      "Required Level: 30"
+      "+38% Enhanced Damage",
+      "+2 to Maximum Damage",
+      "+31 to Attack Rating",
+      "Adds 1-6 lightning damage",
+      "+12 poison damage over 3 seconds",
+      "5% Mana stolen per hit"
     ],
-    "decision": "keep",
-    "notes": "+3 Poison Nova + +3 Summon Resist = 6 skill points on one head. Excellent for Poison Summoner Necro. Superior base. In personal stash.",
-    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_41 PM.jpg",
-    "updated_at": "2026-03-04T07:35:06.490Z"
+    "notes": "Req Level 9, Req Dex 40, Req Str 60. Crossbow - useless for Necro and Barb. Larzuk would add 1 socket (magic item) but still no value for either class.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_04_44 AM.jpg",
+    "updated_at": "2026-03-04T13:16:30.340Z"
   },
   {
-    "id": "blood_mark_gargoyle_head_1",
-    "name": "Blood Mark",
-    "quality": "magic",
+    "id": "plague_scratch_great_sword_1",
+    "name": "Plague Scratch",
+    "quality": "rare",
+    "decision": "vendor",
     "affixes": [
-      "+2 to Decrepify (Necromancer Only)",
-      "Adds 13-28 poison damage over 4 seconds",
-      "+49% Enhanced Defense",
-      "Fire Resist +10%",
-      "Attacker Takes Damage of 3",
-      "Level 3 Poison Dagger (73/82 Charges)",
-      "Poison Length Reduced by 25%",
-      "Requirements -30%",
-      "Required Level: 24"
+      "Two-Hand Damage: 30 to 47",
+      "Durability: 38 of 50",
+      "Required Dexterity: 60",
+      "Required Strength: 100",
+      "Required Level: 18",
+      "Sword Class - Fast Attack Speed",
+      "+10% Increased Attack Speed",
+      "+13% Enhanced Damage",
+      "+2 to Minimum Damage",
+      "+20 to Attack Rating",
+      "Adds 19-36 fire damage",
+      "+2 to Strength"
+    ],
+    "notes": "Low-level rare Great Sword (rlvl 18). Necro cannot use swords. Barb could use but stats are weak endgame. Larzuk gives 1 socket to rares — not worth it. Vendor fodder.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_09_43 AM.jpg",
+    "updated_at": "2026-03-04T13:17:08.295Z"
+  },
+  {
+    "id": "demon_cleaver_flamberge_1",
+    "name": "Demon Cleaver",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 22 to 44",
+      "Durability: 37 of 50",
+      "Required Dexterity: 49",
+      "Required Strength: 70",
+      "Required Level: 43",
+      "Sword Class - Fast Attack Speed",
+      "+73% Enhanced Damage",
+      "+48 to Attack Rating",
+      "+100 poison damage over 6 seconds",
+      "8% Life stolen per hit",
+      "Poison Resist +9%"
+    ],
+    "notes": "Low-tier unique Flamberge. Not useful for Necro (no sword use). Barb could wield but stats are mediocre — low ED%, minimal AR, weak life steal. Not a Larzuk candidate (unique gets 1 socket, not worth it here).",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_09_46 AM.jpg",
+    "updated_at": "2026-03-04T13:17:39.048Z"
+  },
+  {
+    "id": "blood_stinger_giant_sword_1",
+    "name": "Blood Stinger",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Paladin Skill Levels",
+      "+24% Enhanced Damage",
+      "+1 to Maximum Damage",
+      "Adds 4-6 Fire Damage",
+      "Sword Class - Fast Attack Speed",
+      "Required Level: 27",
+      "Two-Hand Damage: 11 to 35"
+    ],
+    "notes": "Giant Sword unique. +1 Paladin Skills is wasted on Necro/Barb. Low damage, not a useful runeword base. No value for target chars.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_09_52 AM.jpg",
+    "updated_at": "2026-03-04T13:18:11.798Z"
+  },
+  {
+    "id": "skull_impaler_claymore_1",
+    "name": "Skull Impaler",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+107% Enhanced Damage",
+      "+1 to Minimum Damage",
+      "+66 to Attack Rating",
+      "4% Mana Stolen per Hit",
+      "Level 1 Concentrate (6/22 Charges)",
+      "Socketed (2)"
+    ],
+    "notes": "Claymore base (normal tier), Req Lvl 48. Already has 2 sockets. Necro can't use swords. Barb could use but normal base with mediocre stats, not worth keeping late game.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_09_55 AM.jpg",
+    "updated_at": "2026-03-04T13:18:44.186Z"
+  },
+  {
+    "id": "fiend_fletch_crossbow_1",
+    "name": "Fiend Fletch",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+62% Enhanced Damage",
+      "+155 to Attack Rating",
+      "Level 3 Multiple Shot (9/41 Charges)",
+      "Requirements -20%"
+    ],
+    "notes": "Crossbow, Req Level 19. Neither Necro nor Barb use crossbows. Low-level magic item, not a Larzuk candidate.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_10_01 AM.jpg",
+    "updated_at": "2026-03-04T13:19:05.951Z"
+  },
+  {
+    "id": "viper_bite_long_sword_1",
+    "name": "Viper Bite",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+13 to Minimum Damage",
+      "+108 to Attack Rating",
+      "Adds 5-105 Lightning Damage",
+      "+9 to Strength",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Long Sword, rlvl 40, Fast Attack Speed. Ethereal so can't be repaired. Not a useful runeword base (Long Sword is low-tier). No value for Necro. Barb could use briefly but will break. Larzuk not worth it on this base.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_10_05 AM.jpg",
+    "updated_at": "2026-03-04T13:19:36.861Z"
+  },
+  {
+    "id": "havoc_veil_horned_helm_1",
+    "name": "Havoc Veil",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Barbarian Skill Levels",
+      "+1 to Battle Orders (Barbarian Only)",
+      "+1 to Battle Cry (Barbarian Only)",
+      "+1 to Increased Stamina (Barbarian Only)",
+      "+59 to Life",
+      "Lightning Resist +16%",
+      "Poison Resist +9%",
+      "Level 2 Grim Ward (10/75 Charges)",
+      "Repairs 1 durability in 33 seconds",
+      "Defense: 30",
+      "Required Strength: 45",
+      "Required Level: 42",
+      "Barbarian Only"
+    ],
+    "notes": "Barbarian Only helm. +2 Barb skills and +1 BO are solid but defense is only 30 and resists are mediocre (16% lightning, 9% poison). Not competitive with Arreat's Face or a well-rolled rare with higher defense. No visible sockets.",
+    "source_screenshot": "Diablo II_ Resurrected 28_02_2026 10_28_20 AM.jpg",
+    "updated_at": "2026-03-04T13:20:09.102Z"
+  },
+  {
+    "id": "dire_carapace_ring_mail_1",
+    "name": "Dire Carapace",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+17% Faster Hit Recovery",
+      "+20% Enhanced Defense",
+      "Cold Resist +26%",
+      "Fire Resist +9%",
+      "Magic Damage Reduced by 1"
+    ],
+    "notes": "Ring Mail base, req lvl 13. No +skills, split low resists, normal difficulty base. Zero endgame value.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 7_07_02 PM.jpg",
+    "updated_at": "2026-03-04T17:07:21.312Z"
+  },
+  {
+    "id": "cruel_quarrel_short_battle_bow_1",
+    "name": "Cruel Quarrel",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 11-30",
+      "+12% Enhanced Damage",
+      "Adds 6-18 damage",
+      "+144 to Attack Rating",
+      "4% Mana stolen per hit",
+      "Required Dexterity: 40 (red)",
+      "Required Strength: 30",
+      "Required Level: 20"
+    ],
+    "notes": "Short Battle Bow - neither Necro nor Barb can use bows. Low level rare bow, worthless.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 7_19_13 PM.jpg",
+    "updated_at": "2026-03-04T17:19:28.921Z"
+  },
+  {
+    "id": "rattlecage_gothic_plate_1",
+    "name": "Rattlecage",
+    "quality": "unique",
+    "decision": "trade",
+    "notes": "Gothic Plate (Normal base), rlvl 29. 25% Crushing Blow makes this a popular merc armor. Non-ladder softcore Traderie: multiple listings at Ist, some at Pul+Lem. Worth listing.",
+    "updated_at": "2026-03-06T10:49:04.395Z"
+  },
+  {
+    "id": "corpse_horn_horned_helm_1",
+    "name": "Corpse Horn",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "5% Bonus to Attack Rating",
+      "+3 to Battle Orders (Barbarian Only)",
+      "+1 to Increased Speed (Barbarian Only)",
+      "+84% Enhanced Defense",
+      "+2 to Energy",
+      "+56 to Life",
+      "Poison Resist +7%",
+      "+5 to Light Radius",
+      "Ethereal (Cannot be Repaired)",
+      "Socketed (1)"
+    ],
+    "notes": "Magic barb helm from Akara shop. +3 BO is the only interesting stat, but it's magic (not rare), ethereal non-repairable, and a normal base (Horned Helm, req lvl 27). Not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 8_43_26 PM.jpg",
+    "updated_at": "2026-03-04T18:44:00.536Z"
+  },
+  {
+    "id": "tome_of_razors_1",
+    "name": "Tome of Razors",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 6",
+      "Chance to Block: 25%",
+      "Durability: 18 of 20",
+      "Warlock Only",
+      "Required Strength: 14",
+      "Required Level: 30",
+      "Adds 21-30 magic damage",
+      "+1 to Apocalypse (Warlock Only)",
+      "+2 to Flame Wave (Warlock Only)",
+      "+3 to Consume (Warlock Only)",
+      "Attacker Takes Damage of 8"
+    ],
+    "notes": "RotW Warlock unique grimoire (normal tier). +3 Consume / +2 Flame Wave / +1 Apocalypse. Low-level (req 30), not elite base. Not usable by Necro or Barb. Low trade value — Warlock players want elite grimoires.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 8_43_33 PM.jpg",
+    "updated_at": "2026-03-04T18:44:26.031Z"
+  },
+  {
+    "id": "artisans_heraldic_shield_1",
+    "name": "Artisan's Heraldic Shield",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 25",
+      "Chance to Block: 40%",
+      "Paladin Only",
+      "Required Strength: 40",
+      "Required Level: 25",
+      "All Resistances +12",
+      "Socketed (3)"
+    ],
+    "notes": "Akara shop item. Paladin Only — unusable by Necro or Barb. Not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 8_44_28 PM.jpg",
+    "updated_at": "2026-03-04T18:44:47.602Z"
+  },
+  {
+    "id": "venom_ward_breast_plate_1",
+    "name": "Venom Ward",
+    "quality": "unique",
+    "affixes": [
+      "Defense: 195",
+      "+90% Enhanced Defense",
+      "+15% to Maximum Poison Resist",
+      "Poison Resist +90%",
+      "Poison Length Reduced by 50%",
+      "+2 to Light Radius",
+      "Ethereal (Cannot be Repaired)",
+      "Required Level: 20",
+      "Required Strength: 20"
     ],
     "decision": "vendor",
-    "notes": "+2 Decrepify is nice but it's a low-level Gargoyle Head. Poison Dagger charges are minor utility. Outclassed by the Superior Zombie Head.",
-    "source_screenshot": "Diablo II_ Resurrected 03_03_2026 6_53_35 PM.jpg",
-    "updated_at": "2026-03-04T07:35:10.670Z"
+    "notes": "Ethereal unique Breast Plate. Low-level unique (req lvl 20), not on the trade value list. Ethereal and cannot be repaired makes it even less useful.",
+    "source_screenshot": "Diablo II_ Resurrected 04_03_2026 8_48_34 PM.jpg",
+    "updated_at": "2026-03-04T18:48:56.805Z"
+  },
+  {
+    "id": "eagle_aegis_scutum_1",
+    "name": "Eagle Aegis",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+10% Faster Hit Recovery",
+      "+30% Faster Block Rate",
+      "20% Increased Chance of Blocking",
+      "+12% Enhanced Defense",
+      "Cold Resist +10%",
+      "Lightning Resist +10%",
+      "Fire Resist +25%",
+      "Poison Resist +10%",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Unique Scutum, req level 25, Ethereal. Low-level unique with no trade demand on Traderie (non-ladder). Ethereal makes it unusable long-term.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 9_08_49 AM.jpg",
+    "updated_at": "2026-03-08T07:09:23.463Z"
+  },
+  {
+    "id": "the_grim_reaper_war_scythe_1",
+    "name": "The Grim Reaper",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+20% Enhanced Damage",
+      "+15 to Minimum Damage",
+      "5% Mana Stolen per Hit",
+      "+100% Deadly Strike",
+      "Prevent Monster Heal"
+    ],
+    "notes": "War Scythe, req level 29. Low-level unique, no +skills, no endgame value for Necro or Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 10_13_21 AM.jpg",
+    "updated_at": "2026-03-05T08:13:41.124Z"
+  },
+  {
+    "id": "superior_crystal_sword_4os_20260305",
+    "name": "Superior Crystal Sword",
+    "quality": "normal",
+    "decision": "trade",
+    "affixes": [
+      "+11% Enhanced Damage",
+      "Socketed (4)",
+      "One-Hand Damage: 5-16",
+      "Required Strength: 43",
+      "Fast Attack Speed"
+    ],
+    "notes": "4os Crystal Sword — excellent Spirit runeword base for Sorceress/Paladin. Low Str req (43) makes it highly accessible. Superior ED is a bonus. Trade to caster players on Traderie.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 11_16_52 AM.jpg",
+    "updated_at": "2026-03-05T09:24:42.165Z"
+  },
+  {
+    "id": "gothic_shield_of_equilibrium_20260305_1131",
+    "name": "Gothic Shield of Equilibrium",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+17% Faster Hit Recovery",
+      "Defense: 34",
+      "Chance to Block: 36%",
+      "Required Strength: 60",
+      "Required Level: 6"
+    ],
+    "notes": "Normal-tier shield, Req Level 6. Single weak affix. No value for any class.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 11_31_04 AM.jpg",
+    "updated_at": "2026-03-05T09:31:30.553Z"
+  },
+  {
+    "id": "gnarled_staff_of_teleportation_20260305",
+    "name": "Gnarled Staff of Teleportation",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Blaze (Sorceress Only)",
+      "Level 2 Teleport (37/37 Charges)",
+      "+50% Damage to Undead",
+      "Two-Hand Damage: 4-12",
+      "Required Level: 24"
+    ],
+    "notes": "Teleport charge staff — explicitly listed as vendor since Teleport staves can be shopped from Ormus. Low-level normal-tier base, weak affix pool.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 2_15_14 PM.jpg",
+    "updated_at": "2026-03-05T12:15:37.470Z"
+  },
+  {
+    "id": "cinquedeas_normal_1",
+    "name": "Cinquedeas",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 15 to 31",
+      "Durability: 21 of 24",
+      "Required Dexterity: 88",
+      "Required Strength: 25",
+      "Required Level: 25",
+      "Dagger Class - Very Fast Attack Speed"
+    ],
+    "notes": "Normal quality base, not elite tier, no sockets, no affixes. No Larzuk candidate (not elite). No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 12_25_25 PM.jpg",
+    "updated_at": "2026-03-05T12:21:42.991Z"
+  },
+  {
+    "id": "bramble_star_flail_1",
+    "name": "Bramble Star",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+13% Enhanced Damage",
+      "+159 to Attack Rating",
+      "Adds 17-60 Fire Damage",
+      "+7 Poison Damage over 3 seconds",
+      "+9 to Life",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Unique Flail, req lvl 24. Low-level unique with no +skills or valuable affixes. No trade demand on NL softcore.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 12_33_08 PM.jpg",
+    "updated_at": "2026-03-05T12:22:25.218Z"
+  },
+  {
+    "id": "gnarled_staff_teleportation_20260305_1425",
+    "name": "Gnarled Staff of Teleportation",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Blaze (Sorceress Only)",
+      "Level 2 Teleport (37/37 Charges)",
+      "+50% Damage to Undead",
+      "Two-Hand Damage: 4 to 12",
+      "Required Level: 24"
+    ],
+    "notes": "Teleport charge staff — shoppable from Ormus. Low-level, no trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 2_25_32 PM.jpg",
+    "updated_at": "2026-03-05T12:25:55.404Z"
+  },
+  {
+    "id": "pain_lance_poleaxe_1",
+    "name": "Pain Lance",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "5% Chance to cast level 3 Fire Bolt on attack",
+      "+2 to Minimum Damage",
+      "+87 to Attack Rating",
+      "Adds 1-160 lightning damage",
+      "Ethereal (Cannot be Repaired)",
+      "Socketed (1)",
+      "Required Level: 25",
+      "Required Strength: 52",
+      "Two-Hand Damage: 29-59"
+    ],
+    "notes": "Normal-tier magic poleaxe, ethereal 1os. Low level, no +skills, no endgame value. No trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 5_29_58 PM.jpg",
+    "updated_at": "2026-03-05T15:30:31.416Z"
+  },
+  {
+    "id": "superior_great_helm_053026_530pm",
+    "name": "Superior Great Helm",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+11% Enhanced Defense",
+      "32% Better Chance of Getting Magic Items",
+      "Increase Maximum Durability 11%",
+      "Socketed (2)"
+    ],
+    "notes": "Normal-tier helm, Req Level 12, 2 sockets. Despite 32% MF, no trade demand in flooded non-ladder economy. Not elite, no +skills. Budget Lore base at best.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 5_30_03 PM.jpg",
+    "updated_at": "2026-03-05T15:31:24.992Z"
+  },
+  {
+    "id": "havoc_edge_great_sword_1",
+    "name": "Havoc Edge",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+24% Enhanced Damage",
+      "Adds 1-13 lightning damage",
+      "Adds 1-4 cold damage",
+      "6% Life stolen per hit",
+      "+2 to Mana after each Kill",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Normal-tier Great Sword, req level 15. Magic, ethereal. No +skills, low level, no endgame value for any class. No trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 05_03_2026 5_55_54 PM.jpg",
+    "updated_at": "2026-03-05T15:56:19.628Z"
+  },
+  {
+    "id": "battlebranch_polaxe_1",
+    "name": "The Battlebranch",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+30% Increased Attack Speed",
+      "+70% Enhanced Damage",
+      "+69 to Attack Rating",
+      "7.5% Life Stolen per Hit",
+      "+10 to Dexterity"
+    ],
+    "notes": "Low-level unique polearm (req 25). No endgame use, no trade value in non-ladder softcore.",
+    "source_screenshot": "Captures - File Explorer 05_03_2026 5_55_51 PM.png",
+    "updated_at": "2026-03-05T16:10:35.862Z"
+  },
+  {
+    "id": "superior_poleaxe_1",
+    "name": "Superior Poleaxe",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Attack Rating",
+      "Increase Maximum Durability 10%",
+      "Socketed (4)"
+    ],
+    "notes": "Normal-tier non-eth polearm. 4 sockets but not elite — no trade demand. Vendor.",
+    "source_screenshot": "Inbox (1,783) - eric.georgiades@gmail.com - Gmail and 36 more pages - Personal - Microsoft​ Edge 06_03_2026 6_51_23 PM.jpg",
+    "updated_at": "2026-03-06T16:51:59.271Z"
+  },
+  {
+    "id": "spirit_jack_ancient_armor_20260307_0737",
+    "name": "Spirit Jack Ancient Armor",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+10% Faster Hit Recovery",
+      "+2 to Dexterity",
+      "Fire Resist +14%",
+      "Poison Length Reduced by 50%"
+    ],
+    "notes": "Defense 220, Req Str 100, Req Lvl 13. Magic quality — cannot be used for runewords. Weak affixes, no value for any class.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_37_17 AM.jpg",
+    "updated_at": "2026-03-07T05:37:46.856Z"
+  },
+  {
+    "id": "havoc_badge_unraveller_head_1",
+    "name": "Havoc Badge",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Poison Explosion (Necromancer Only)",
+      "Adds 5-14 poison damage over 3 seconds",
+      "+63% Enhanced Defense",
+      "+7 to Mana",
+      "All Resistances +12",
+      "Magic Damage Reduced by 2",
+      "Requirements -20%",
+      "Chance to Block: 28%"
+    ],
+    "notes": "Magic Unraveller Head (normal base, not elite). Only +2 to one niche Necro skill, no sockets, req level 21. Not worth keeping or trading.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_38_49 AM.jpg",
+    "updated_at": "2026-03-07T05:39:13.494Z"
+  },
+  {
+    "id": "loath_impaler_balanced_knife_1",
+    "name": "Loath Impaler",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Warlock Skills",
+      "+8 to Minimum Damage",
+      "+10 to Attack Rating",
+      "6% Life stolen per hit",
+      "Throw Damage: 14 to 14",
+      "One-Hand Damage: 9 to 10",
+      "Required Dexterity: 51",
+      "Required Level: 22",
+      "Dagger Class - Very Fast Attack Speed"
+    ],
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_42_56 AM.jpg",
+    "notes": "Normal-tier Balanced Knife (throwing dagger), req level 22. +1 Warlock Skills is the only notable affix but item is low-level and weak — no trade demand on non-ladder for this base.",
+    "updated_at": "2026-03-07T05:43:35.441Z"
+  },
+  {
+    "id": "doom_stake_throwing_spear_1",
+    "name": "Doom Stake",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "Throw Damage: 21-59",
+      "One-Hand Damage: 8-32",
+      "Required Dexterity: 65",
+      "Required Level: 19",
+      "Javelin Class - Fast Attack Speed",
+      "5% Chance to cast level 1 Amplify Damage on striking",
+      "+77% Enhanced Damage",
+      "+6 to Maximum Damage",
+      "+40 to Attack Rating",
+      "+6 poison damage over 2 seconds",
+      "6% Mana stolen per hit"
+    ],
+    "notes": "Low-level unique (req lvl 19) throwing spear. No +skills. Below req lvl 40 threshold for trade consideration. No demand on non-ladder.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_00_38 AM.jpg",
+    "updated_at": "2026-03-07T06:01:07.534Z"
+  },
+  {
+    "id": "jewel_of_fervor_fara_20260307",
+    "name": "Jewel of Fervor",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+15% Increased Attack Speed"
+    ],
+    "notes": "Fara shop item, Cost 3895. Single-stat IAS jewel, no res/skills. Not worth buying — no trade value in NL softcore, not useful for Necro/Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_01_14 AM.jpg",
+    "updated_at": "2026-03-07T06:01:43.142Z"
+  },
+  {
+    "id": "jade_ring_fara_20260307",
+    "name": "Jade Ring",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Poison Resist +30%",
+      "Required Level: 13"
+    ],
+    "notes": "Single-affix magic ring from Fara's shop. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_01_27 AM.jpg",
+    "updated_at": "2026-03-07T06:02:04.613Z"
+  },
+  {
+    "id": "fiend_visage_bone_helm_1",
+    "name": "Fiend Visage",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 60",
+      "5% Bonus to Attack Rating",
+      "+63% Enhanced Defense",
+      "+7 to Energy",
+      "+6 to Life",
+      "+5 to Light Radius",
+      "Socketed (1)"
+    ],
+    "notes": "Magic Bone Helm, req lvl 18. No +skills, weak affixes. Not a useful base (normal tier, magic). Pure vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_02_00 AM.jpg",
+    "updated_at": "2026-03-07T06:02:27.672Z"
+  },
+  {
+    "id": "aldurs_rhythm_fara_20260307",
+    "name": "Aldur's Rhythm",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "+30% Increased Attack Speed",
+      "Adds 40-62 damage",
+      "+200% Damage to Demons",
+      "Adds 50-75 lightning damage",
+      "5% Mana stolen per hit",
+      "10% Life stolen per hit",
+      "+50% Damage to Undead",
+      "Socketed (3)"
+    ],
+    "notes": "Seen in Fara's shop. Druid set weapon (Aldur's Watchtower). No non-ladder PC listings on Traderie — all 20+ listings are ladder only. Not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_21_32 AM.jpg",
+    "updated_at": "2026-03-07T06:22:20.145Z"
+  },
+  {
+    "id": "aldurs_rhythm_jagged_star_1",
+    "name": "Aldur's Rhythm",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "+30% Increased Attack Speed",
+      "Adds 40-62 damage",
+      "+200% Damage to Demons",
+      "Adds 50-75 lightning damage",
+      "5% Mana stolen per hit",
+      "10% Life stolen per hit",
+      "+50% Damage to Undead",
+      "Socketed (3)"
+    ],
+    "notes": "Aldur's Watchtower Druid set weapon. Jagged Star (Exceptional), 3 sockets. No non-ladder PC listings on Traderie — all 50 results are ladder. Not useful for Necro/Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_23_10 AM.jpg",
+    "updated_at": "2026-03-07T06:23:51.215Z"
+  },
+  {
+    "id": "gladius_eth_1os_070326",
+    "name": "Gladius",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 12 to 33",
+      "Durability: 13 of 13",
+      "Required Strength: 15",
+      "Required Level: 18",
+      "Sword Class - Fast Attack Speed",
+      "Ethereal (Cannot be Repaired)",
+      "Socketed (1)"
+    ],
+    "notes": "White ethereal Gladius with 1 socket. Normal-tier base (not elite), req lvl 18. No trade demand. Larzuk candidate only for elite bases.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_44_50 AM.jpg",
+    "updated_at": "2026-03-07T06:45:20.407Z"
+  },
+  {
+    "id": "amulet_of_the_apprentice_1",
+    "name": "Amulet of the Apprentice",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+10% Faster Cast Rate"
+    ],
+    "notes": "Req level 3, single weak affix, no trade value",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_45_14 AM.jpg",
+    "updated_at": "2026-03-07T06:45:40.059Z"
+  },
+  {
+    "id": "stormstrike_short_battle_bow_1",
+    "name": "Stormstrike",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+25% Piercing Attack",
+      "+89% Enhanced Damage",
+      "+28 to Attack Rating",
+      "Adds 1-30 lightning damage",
+      "+8 to Strength",
+      "Lightning Resist +25%"
+    ],
+    "notes": "Short Battle Bow, req lvl 25. Low-level unique bow — no trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_49_03 AM.jpg",
+    "updated_at": "2026-03-07T06:49:33.634Z"
+  },
+  {
+    "id": "brimstone_cudgel_fara_20260307",
+    "name": "Brimstone Cudgel",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+75% Enhanced Damage",
+      "+50 to Attack Rating",
+      "Adds 1-8 lightning damage",
+      "Adds 4-13 cold damage",
+      "Requirements -20%",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Fara shop item. Low-level magic Barbed Club, req lvl 20, no +skills. Not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 8_50_07 AM.jpg",
+    "updated_at": "2026-03-07T06:50:33.090Z"
+  },
+  {
+    "id": "crude_bec_de_corbin_20260307_091255",
+    "name": "Crude Bec-de-Corbin",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 9 to 63",
+      "Durability: 16 of 18",
+      "Required Dexterity: 91",
+      "Required Strength: 133",
+      "Required Level: 25",
+      "Polearm Class - Normal Attack Speed",
+      "Crude (inferior quality prefix)",
+      "Not ethereal"
+    ],
+    "notes": "Inferior (Crude) non-eth Bec-de-Corbin. Not a viable Larzuk candidate or merc base. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 9_12_55 AM.jpg",
+    "updated_at": "2026-03-07T07:13:27.661Z"
+  },
+  {
+    "id": "halberd_3os_20260307_091302",
+    "name": "Halberd",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 12 to 45",
+      "Durability: 46 of 55",
+      "Required Dexterity: 47",
+      "Required Strength: 75",
+      "Polearm Class - Normal Attack Speed",
+      "Socketed (3)"
+    ],
+    "notes": "Normal-tier polearm, only 3 sockets. Not elite, no runeword demand (Insight/Infinity need 4os). Not a Larzuk candidate (not elite). No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 9_13_02 AM.jpg",
+    "updated_at": "2026-03-07T07:14:02.595Z"
+  },
+  {
+    "id": "deaths_touch_war_sword_1",
+    "name": "Death's Touch",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "+25% Enhanced Damage",
+      "4% Life stolen per hit"
+    ],
+    "notes": "War Sword. Part of Death's Disguise Normal set (Death's Touch, Death's Guard, Death's Hand). Normal-difficulty set — worthless in non-ladder economy.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 9_14_54 AM.jpg",
+    "updated_at": "2026-03-07T07:15:18.124Z"
+  },
+  {
+    "id": "edge_bow_2os_20260307",
+    "name": "Edge Bow",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 6-19",
+      "Required Dexterity: 43",
+      "Required Strength: 25",
+      "Required Level: 18",
+      "Bow Class - Normal Attack Speed",
+      "Socketed (2)"
+    ],
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 9_22_00 AM.jpg",
+    "notes": "Normal-tier bow, no trade demand on non-ladder",
+    "updated_at": "2026-03-07T07:22:20.094Z"
+  },
+  {
+    "id": "alpha_helm_volcano_20260307",
+    "name": "Alpha Helm",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Volcano (Druid Only)",
+      "Socketed (3)"
+    ],
+    "notes": "Druid pelt, Defense 53, Req Level 26, Req Str 44. Low-level base with only +2 to one fire skill. No trade demand on non-ladder. Useless for Necro/Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 9_22_58 AM.jpg",
+    "updated_at": "2026-03-07T07:23:39.468Z"
+  },
+  {
+    "id": "doom_hide_light_plate_1",
+    "name": "Doom Hide Light Plate",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+25% Enhanced Defense",
+      "+31 to Life",
+      "Cold Resist +30%",
+      "Poison Resist +8%",
+      "Magic Damage Reduced by 2"
+    ],
+    "notes": "Magic Normal-tier Light Plate, Req Lvl 18. No +skills, low-level, no use for any build. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 9_25_31 AM.jpg",
+    "updated_at": "2026-03-07T07:26:01.238Z"
+  },
+  {
+    "id": "bill_polearm_20260307_175816",
+    "name": "Bill",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 14 to 53",
+      "Durability: 32 of 50",
+      "Required Strength: 95",
+      "Required Level: 25",
+      "Polearm Class - Normal Attack Speed"
+    ],
+    "notes": "Normal-tier white polearm. Not elite, no runeword value. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 5_58_16 PM.jpg",
+    "updated_at": "2026-03-07T15:58:43.416Z"
+  },
+  {
+    "id": "gothic_axe_3os_20260307",
+    "name": "Gothic Axe",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 18-70",
+      "Durability: 31 of 50",
+      "Required Dexterity: 79",
+      "Required Strength: 115",
+      "Required Level: 25",
+      "Axe Class - Fast Attack Speed",
+      "Socketed (3)"
+    ],
+    "notes": "Normal-tier (not elite/exceptional) white axe with 3 sockets. No trade value in non-ladder flooded economy. Not useful for Necro or Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 5_58_23 PM.jpg",
+    "updated_at": "2026-03-07T15:59:16.012Z"
+  },
+  {
+    "id": "saintly_gothic_plate_1",
+    "name": "Saintly Gothic Plate",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+75% Enhanced Defense",
+      "Defense: 238",
+      "Required Strength: 70",
+      "Required Level: 23"
+    ],
+    "notes": "Normal-tier magic armor in Fara's shop. Low req level, only +75% ED, no skills or useful affixes. Not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_25_30 PM.jpg",
+    "updated_at": "2026-03-07T16:25:58.573Z"
+  },
+  {
+    "id": "bitter_shell_great_helm_1",
+    "name": "Bitter Shell",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+10% Faster Hit Recovery",
+      "+60% Enhanced Defense",
+      "+6 to Energy",
+      "Poison Resist +11%",
+      "Repairs 1 durability in 33 seconds"
+    ],
+    "notes": "Great Helm, Req Level 18. No +skills, low level, no trade value for any class.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_39_09 PM.jpg",
+    "updated_at": "2026-03-07T16:39:36.694Z"
+  },
+  {
+    "id": "superior_full_helm_20260307_183912",
+    "name": "Superior Full Helm",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 26",
+      "Durability: 33 of 33",
+      "Required Strength: 41",
+      "Increase Maximum Durability 13%"
+    ],
+    "notes": "Normal-tier helm base, not elite. Superior affix is max durability only — no ED%, no useful prefix. Not a Larzuk candidate (non-elite). No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_39_12 PM.jpg",
+    "updated_at": "2026-03-07T16:40:01.676Z"
+  },
+  {
+    "id": "superior_lochaber_axe_20260307",
+    "name": "Superior Lochaber Axe",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 6-58",
+      "Durability: 57 of 57",
+      "Required Strength: 80",
+      "Required Level: 21",
+      "Polearm Class - Normal Attack Speed",
+      "Increase Maximum Durability 15%"
+    ],
+    "notes": "Normal-tier polearm from Fara's shop. Superior affix only adds max durability. Not an elite base, no trade or keep value.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_43_56 PM.jpg",
+    "updated_at": "2026-03-07T16:44:22.768Z"
+  },
+  {
+    "id": "ghoul_saw_claymore_1",
+    "name": "Ghoul Saw",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+40% Enhanced Damage",
+      "+4 to Minimum Damage",
+      "+126 to Attack Rating",
+      "Adds 1-2 cold damage",
+      "+7 poison damage over 3 seconds"
+    ],
+    "notes": "Magic Claymore, Normal tier, req lvl 13. In Fara's shop — not worth buying. No +skills, weak affixes, useless for Necro/Barb/any class.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_44_00 PM.jpg",
+    "updated_at": "2026-03-07T16:44:48.764Z"
+  },
+  {
+    "id": "corpse_wood_partizan_1",
+    "name": "Corpse Wood Partizan",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+10% Increased Attack Speed",
+      "7% Life stolen per hit",
+      "Lightning Resist +5%",
+      "Repairs 1 durability in 20 seconds",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Magic normal-tier Partizan, ethereal. Req level 23. Not elite so no runeword value. Weak affixes, no skills. Vendor.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_46_08 PM.jpg",
+    "updated_at": "2026-03-07T16:46:39.612Z"
+  },
+  {
+    "id": "havoc_neck_short_war_bow_1",
+    "name": "Havoc Neck",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+18 to Maximum Damage",
+      "Adds 1-3 Cold Damage",
+      "+6 Poison Damage over 2 seconds",
+      "Cold Resist +9%"
+    ],
+    "notes": "Magic Short War Bow, rlvl 18. Low-level bow with no +skills — no trade demand for bows per trade guide.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 6_46_13 PM.jpg",
+    "updated_at": "2026-03-07T16:47:07.011Z"
+  },
+  {
+    "id": "circlet_white_20260307_1",
+    "name": "Circlet",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 29",
+      "Durability: 23 of 35",
+      "Required Level: 16"
+    ],
+    "notes": "Plain white normal-tier circlet, no affixes, no elite base value, not a Larzuk candidate",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_24_50 PM.jpg",
+    "updated_at": "2026-03-07T17:25:14.381Z"
+  },
+  {
+    "id": "superior_basinet_20260307_192454",
+    "name": "Superior Basinet",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 84",
+      "Durability: 33 of 33",
+      "Required Strength: 82",
+      "Required Level: 25",
+      "Increase Maximum Durability 11%"
+    ],
+    "notes": "Normal-tier helm, not elite. Superior affix is only +durability, no ED. Not a useful Larzuk base.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_24_54 PM.jpg",
+    "updated_at": "2026-03-07T17:25:43.289Z"
+  },
+  {
+    "id": "brimstone_pale_pike_fara_20260307",
+    "name": "Brimstone Pale Pike",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Barbarian Skill Levels",
+      "+20% Increased Attack Speed",
+      "+10% Enhanced Damage",
+      "+1 to Minimum Damage",
+      "+17 to Attack Rating",
+      "Knockback",
+      "Socketed (2)"
+    ],
+    "notes": "Fara shop item — Normal-tier Pale Pike, not worth buying. Normal base has too low damage for end-game Barb builds. Not worth purchasing even with +1 Barb skills and 2os.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_29_30 PM.jpg",
+    "updated_at": "2026-03-07T17:30:00.917Z"
+  },
+  {
+    "id": "brimstone_pale_pike_20260307",
+    "name": "Brimstone Pale Pike",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Barbarian Skill Levels",
+      "+20% Increased Attack Speed",
+      "+10% Enhanced Damage",
+      "+1 to Minimum Damage",
+      "+17 to Attack Rating",
+      "Knockback",
+      "Socketed (2)",
+      "Required Level: 22",
+      "Required Strength: 60",
+      "Required Dexterity: 45"
+    ],
+    "notes": "Normal-tier Pike (not elite), low damage, low req level. +1 Barb skills is nice but base is worthless for end-game. Fara shop browse. No trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 7_34_01 PM.jpg",
+    "updated_at": "2026-03-07T17:34:43.115Z"
+  },
+  {
+    "id": "shadow_wing_amulet_1",
+    "name": "Shadow Wing",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Amazon Skill Levels",
+      "+18 to Attack Rating",
+      "+16 to Energy",
+      "+38 to Life",
+      "Half Freeze Duration",
+      "+10% Damage Taken Goes To Mana"
+    ],
+    "notes": "Req lvl 27 unique amulet. +1 Amazon skills but weak secondary affixes. No Traderie listings found (non-ladder). Low-level unique = vendor.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_15_31 PM.jpg",
+    "updated_at": "2026-03-07T20:16:16.616Z"
+  },
+  {
+    "id": "war_dart_1",
+    "name": "War Dart",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Throw Damage: 14-27",
+      "One-Hand Damage: 6-24",
+      "Quantity: 107 of 240",
+      "Required Dexterity: 97",
+      "Required Strength: 25",
+      "Required Level: 25",
+      "Dagger Class - Very Fast Attack Speed"
+    ],
+    "notes": "Normal quality throwing dagger stack. No magic affixes. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_15_41 PM.jpg",
+    "updated_at": "2026-03-07T20:16:41.995Z"
+  },
+  {
+    "id": "havoc_horn_razor_bow_1",
+    "name": "Havoc Horn",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+35% Enhanced Damage",
+      "+4 to Maximum Damage",
+      "+207 to Attack Rating",
+      "Adds 6-20 cold damage",
+      "4% Mana stolen per hit"
+    ],
+    "notes": "Rare Razor Bow, req lvl 24. Normal-tier bow, no trade demand. Fara shop item.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_22_39 PM.jpg",
+    "updated_at": "2026-03-07T20:23:20.332Z"
+  },
+  {
+    "id": "field_plate_fara_20260307",
+    "name": "Field Plate",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 104",
+      "Durability: 45 of 48",
+      "Required Strength: 55"
+    ],
+    "notes": "Normal-tier armor browsed at Fara's shop. Not elite, no affixes. Worthless.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_25_13 PM.jpg",
+    "updated_at": "2026-03-07T20:25:46.927Z"
+  },
+  {
+    "id": "hailstone_scythe_battle_axe_1",
+    "name": "Hailstone Scythe Battle Axe",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+24% Enhanced Damage",
+      "+32 to Attack Rating",
+      "Adds 1-7 lightning damage",
+      "Adds 1-4 cold damage"
+    ],
+    "notes": "Normal-tier Battle Axe, req level 9. No +skills, weak affixes. Browsed at Fara's shop. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_25_21 PM.jpg",
+    "updated_at": "2026-03-07T20:26:15.282Z"
+  },
+  {
+    "id": "tangerine_barbed_shield_of_deflecting_1",
+    "name": "Tangerine Barbed Shield of Deflecting",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+30% Faster Block Rate",
+      "20% Increased Chance of Blocking",
+      "Lightning Resist +8%"
+    ],
+    "notes": "Magic Barbed Shield from Fara's shop. Low-level, not a Monarch, no trade value for any class.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_38_10 PM.jpg",
+    "updated_at": "2026-03-07T20:38:38.137Z"
+  },
+  {
+    "id": "fiend_needle_heavy_crossbow_1",
+    "name": "Fiend Needle",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "Adds 1-104 Lightning Damage",
+      "Lightning Resist +7%",
+      "Requirements -30%"
+    ],
+    "notes": "Heavy Crossbow, req lvl 18, normal-tier base. Low-level rare crossbow from Fara's shop — no trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 07_03_2026 10_38_59 PM.jpg",
+    "updated_at": "2026-03-07T20:39:32.180Z"
+  },
+  {
+    "id": "pain_sunder_double_axe_1",
+    "name": "Pain Sunder",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+42% Enhanced Damage",
+      "+18 to Attack Rating",
+      "Adds 22-32 fire damage",
+      "Adds 1-15 lightning damage",
+      "4% Mana stolen per hit"
+    ],
+    "notes": "Double Axe, normal-tier base, req level 18. No +skills, low-level elemental damage and mana leech. Browsing Fara's shop. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_04_42 AM.jpg",
+    "updated_at": "2026-03-08T06:05:10.118Z"
+  },
+  {
+    "id": "irathas_cuff_20260308_080526",
+    "name": "Iratha's Cuff",
+    "quality": "set",
+    "decision": "vendor",
+    "affixes": [
+      "Cold Resist +30%",
+      "Half Freeze Duration"
+    ],
+    "notes": "Part of Iratha's Finery set. Normal-difficulty set — explicitly on vendor list. Low-level (req lvl 15), no value in non-ladder economy.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_05_26 AM.jpg",
+    "updated_at": "2026-03-08T06:05:48.496Z"
+  },
+  {
+    "id": "glooms_trap_mesh_belt_20260308",
+    "name": "Gloom's Trap",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "5% Mana stolen per hit",
+      "+128% Enhanced Defense",
+      "+15 to Vitality",
+      "Increase Maximum Mana 15%",
+      "Regenerate Mana 15%",
+      "-3 to Light Radius",
+      "Belt Size: +12 Slots",
+      "Defense: 93",
+      "Req Str: 58",
+      "Req Lvl: 36"
+    ],
+    "notes": "Traderie majority asks 1 pgem — below trade threshold. Low-level mana belt, not useful for Necro/Barb.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_05_34 AM.jpg",
+    "updated_at": "2026-03-08T06:06:39.836Z"
+  },
+  {
+    "id": "skull_song_partizan_1",
+    "name": "Skull Song",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+14% Enhanced Damage",
+      "+1 to Maximum Damage",
+      "+156 to Attack Rating",
+      "+1 Cold Damage",
+      "Fire Resist +7%"
+    ],
+    "notes": "Partizan base, req lvl 23. Low-level unique with weak affixes — no trade demand on non-ladder.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_25_29 AM.jpg",
+    "updated_at": "2026-03-08T06:25:58.504Z"
+  },
+  {
+    "id": "ancient_sword_normal_20260308_082535",
+    "name": "Ancient Sword",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 18 to 43",
+      "Durability: 27 of 44",
+      "Required Dexterity: 88",
+      "Required Strength: 127",
+      "Required Level: 25",
+      "Sword Class - Fast Attack Speed"
+    ],
+    "notes": "Plain white normal-tier sword, no sockets, not elite. No Larzuk or trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_25_35 AM.jpg",
+    "updated_at": "2026-03-08T06:26:25.088Z"
+  },
+  {
+    "id": "bitter_bar_burnt_wand_20260308",
+    "name": "Bitter Bar",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Curses (Necromancer Only)",
+      "10% Chance to cast level 3 Nova on striking",
+      "Hit Causes Monster to Flee +100%",
+      "+18 to Energy",
+      "+90 to Mana",
+      "+50% Damage to Undead"
+    ],
+    "notes": "Normal-tier Burnt Wand. +2 Curses is a useful necro mod but non-elite base makes it vendor trash. Flee mod is anti-synergy for summoner. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_25_40 AM.jpg",
+    "updated_at": "2026-03-08T06:26:57.964Z"
+  },
+  {
+    "id": "pain_lance_short_spear_1",
+    "name": "Pain Lance",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+46% Enhanced Damage",
+      "+34 to Attack Rating",
+      "Adds 1-6 Lightning Damage",
+      "6% Life Stolen per Hit",
+      "Lightning Resist +5%",
+      "Replenishes Quantity"
+    ],
+    "notes": "Short Spear, rlvl 15, normal-tier base. No +skills. Browsed in Fara's shop. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_40_31 AM.jpg",
+    "updated_at": "2026-03-08T06:41:02.554Z"
+  },
+  {
+    "id": "superior_claymore_20260308_084355",
+    "name": "Superior Claymore",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Attack Rating",
+      "Two-Hand Damage: 13-30",
+      "Durability: 39 of 50",
+      "Required Strength: 47",
+      "Sword Class - Normal Attack Speed"
+    ],
+    "notes": "Normal-tier (non-elite) superior sword. Not a useful runeword base. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_43_55 AM.jpg",
+    "updated_at": "2026-03-08T06:44:22.318Z"
+  },
+  {
+    "id": "superior_scissors_katar_20260308_084556",
+    "name": "Superior Scissors Katar",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+11% Enhanced Damage"
+    ],
+    "notes": "Normal-tier Assassin claw, not elite. No runeword or Larzuk value. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_45_56 AM.jpg",
+    "updated_at": "2026-03-08T06:46:20.779Z"
+  },
+  {
+    "id": "superior_flanged_mace_20260308_085935",
+    "name": "Superior Flanged Mace",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+11% Enhanced Damage",
+      "Increase Maximum Durability 13%",
+      "+50% Damage to Undead",
+      "One-Hand Damage: 16 to 25",
+      "Required Strength: 61",
+      "Required Level: 23",
+      "Mace Class - Fast Attack Speed"
+    ],
+    "notes": "Normal-tier mace base, not elite. Superior affixes (+11% ED) don't add trade value. No use for Necro/Barb endgame. Not a Larzuk candidate (not elite).",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_59_35 AM.jpg",
+    "updated_at": "2026-03-08T07:00:03.953Z"
+  },
+  {
+    "id": "bramble_whorl_sacred_globe_20260308_090208",
+    "name": "Bramble Whorl Sacred Globe",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Blizzard (Sorceress Only)",
+      "+1 to Shiver Armor (Sorceress Only)",
+      "+13 to Energy",
+      "+68 to Mana",
+      "Magic Damage Reduced by 2",
+      "Level 1 Blizzard (16/33 Charges)"
+    ],
+    "notes": "Normal-tier orb base (Sacred Globe), req lvl 30. Magic quality, shoppable from vendors. No trade value in NL economy.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 9_02_08 AM.jpg",
+    "updated_at": "2026-03-08T07:02:43.239Z"
+  },
+  {
+    "id": "rune_rock_barbed_shield_1",
+    "name": "Rune Rock",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 114",
+      "Chance to Block: 37%",
+      "Required Strength: 55",
+      "Required Level: 25",
+      "5% Chance to cast level 3 Frost Nova when struck",
+      "Cold Resist +5%",
+      "Lightning Resist +5%",
+      "Fire Resist +14%",
+      "Poison Resist +29%",
+      "Magic Damage Reduced by 2",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Low-level unique Barbed Shield (req level 25). Weak resistances, no +skills, ethereal so unrepairable. No Traderie listings — no trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 9_02_29 AM.jpg",
+    "updated_at": "2026-03-08T07:03:20.951Z"
+  },
+  {
+    "id": "damaged_pavise_20260308_1904",
+    "name": "Damaged Pavise",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 57",
+      "Chance to Block: 44%",
+      "Durability: 19 of 23",
+      "Required Strength: 133",
+      "Required Level: 25"
+    ],
+    "notes": "Normal white shield, no sockets, not elite. Viewed at Fara shop. No Larzuk/Spirit value — not Monarch. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_04_06 PM.jpg",
+    "updated_at": "2026-03-08T17:04:41.261Z"
+  },
+  {
+    "id": "soul_razor_stiletto_20260308",
+    "name": "Soul Razor",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+56 to Attack Rating",
+      "+69% Damage to Demons",
+      "+120 to Attack Rating against Demons",
+      "Adds 4-7 fire damage",
+      "Adds 1-2 cold damage",
+      "+5 to Mana after each Kill"
+    ],
+    "notes": "Unique Stiletto, req level 25. Low-level unique with no +skills — vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_04_16 PM.jpg",
+    "updated_at": "2026-03-08T17:05:16.324Z"
+  },
+  {
+    "id": "dire_bolt_reflex_bow_20260308",
+    "name": "Dire Bolt",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Bow and Crossbow Skills (Amazon Only)",
+      "+10% Increased Attack Speed",
+      "+53% Damage to Demons",
+      "+108 to Attack Rating against Demons",
+      "Lightning Resist +9%"
+    ],
+    "notes": "Normal-tier Reflex Bow from Fara's shop. Not worth buying — normal bows have no trade demand. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_15_40 PM.jpg",
+    "updated_at": "2026-03-08T17:16:07.855Z"
+  },
+  {
+    "id": "bone_scratch_trident_20260308_191548",
+    "name": "Bone Scratch Trident",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+52 to Attack Rating",
+      "+197% Damage to Undead",
+      "+230 to Attack Rating against Undead",
+      "Adds 1-12 lightning damage",
+      "Adds 8-48 cold damage",
+      "5% Mana stolen per hit",
+      "Fire Resist +8%"
+    ],
+    "notes": "Fara's shop. Normal-tier Trident, req lvl 37. No +skills, niche undead damage mods. No trade value for any class.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_15_48 PM.jpg",
+    "updated_at": "2026-03-08T17:16:45.085Z"
+  },
+  {
+    "id": "superior_barbed_shield_20260308_1716",
+    "name": "Superior Barbed Shield",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 77",
+      "Chance to Block: 37%",
+      "Durability: 63 of 63",
+      "Required Strength: 65",
+      "Required Level: 25",
+      "Increase Maximum Durability 15%"
+    ],
+    "notes": "Normal-tier shield, not elite. Superior +15% durability has no trade value. Not a Spirit base (not Monarch/Paladin shield). Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_16_14 PM.jpg",
+    "updated_at": "2026-03-08T17:17:19.720Z"
+  },
+  {
+    "id": "spetum_normal_20260308_1",
+    "name": "Spetum",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 15 to 23",
+      "Durability: 14 of 28",
+      "Required Dexterity: 35",
+      "Required Strength: 54",
+      "Spear Class - Slow Attack Speed"
+    ],
+    "notes": "Normal-tier white polearm, no sockets, no affixes. Not an elite base — no Larzuk or runeword value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_23_02 PM.jpg",
+    "updated_at": "2026-03-08T17:23:28.788Z"
+  },
+  {
+    "id": "superior_hand_scythe_20260308_1",
+    "name": "Superior Hand Scythe",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+13% Enhanced Damage",
+      "+3 to Lightning Sentry (Assassin Only)",
+      "Increase Maximum Durability 15%"
+    ],
+    "notes": "Normal-tier claw base, not elite. +3 Lightning Sentry staff mod is wasted on non-elite base. No Larzuk candidate. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_23_13 PM.jpg",
+    "updated_at": "2026-03-08T17:24:11.436Z"
+  },
+  {
+    "id": "savage_great_axe_of_excellence_1",
+    "name": "Savage Great Axe of Excellence",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+69% Enhanced Damage",
+      "+5 to Minimum Damage",
+      "Axe Class - Fast Attack Speed"
+    ],
+    "notes": "Low-level (req 19) normal-tier magic axe, damage mods only, no +skills. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_23_21 PM.jpg",
+    "updated_at": "2026-03-08T17:24:36.968Z"
+  },
+  {
+    "id": "simbilan_normal_20260308_1",
+    "name": "Simbilan",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Throw Damage: 27-50",
+      "One-Hand Damage: 8-32",
+      "Quantity: 36/60",
+      "Req Dex: 80",
+      "Req Str: 80",
+      "Req Level: 25",
+      "Javelin Class - Normal Attack Speed"
+    ],
+    "notes": "Normal quality (white text). Base throwing javelin, no magical affixes. Low level, no trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_23_23 PM.jpg",
+    "updated_at": "2026-03-08T17:32:06.822Z"
+  },
+  {
+    "id": "superior_hand_scythe_ls3_20260308",
+    "name": "Superior Hand Scythe",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+13% Enhanced Damage",
+      "+3 to Lightning Sentry (Assassin Only)",
+      "Increase Maximum Durability 15%"
+    ],
+    "notes": "Exceptional-tier claw (not elite). +3 LS is notable but non-elite base has no trade demand in non-ladder. No Traderie listings found. Vendor.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_23_50 PM.jpg",
+    "updated_at": "2026-03-08T17:33:13.221Z"
+  },
+  {
+    "id": "dimensional_blade_3os_20260308",
+    "name": "Dimensional Blade",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 13 to 35",
+      "Durability: 11 of 20",
+      "Required Dexterity: 60",
+      "Required Strength: 85",
+      "Required Level: 25",
+      "Sword Class - Fast Attack Speed",
+      "Socketed (3)"
+    ],
+    "notes": "Non-elite base (Req Level 25), too low for endgame runewords. No trade value on non-ladder.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_25_19 PM.jpg",
+    "updated_at": "2026-03-08T17:34:12.219Z"
+  },
+  {
+    "id": "dimensional_blade_3os_fara_20260308_1930",
+    "name": "Dimensional Blade",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 13 to 35",
+      "Durability: 11 of 20",
+      "Required Dexterity: 60",
+      "Required Strength: 85",
+      "Required Level: 25",
+      "Sword Class - Fast Attack Speed",
+      "Socketed (3)"
+    ],
+    "notes": "White elite sword with 3os, browsed in Fara's shop. Dimensional Blade is not a popular runeword base — low damage, no high-value 3os sword runewords make this worth buying. Skip.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_30_34 PM.jpg",
+    "updated_at": "2026-03-08T17:34:56.185Z"
+  },
+  {
+    "id": "corpse_harp_short_battle_bow_1",
+    "name": "Corpse Harp",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+23% Enhanced Damage",
+      "+6 to Maximum Damage",
+      "+54 to Attack Rating",
+      "Adds 1-6 Lightning Damage"
+    ],
+    "notes": "Low-level unique Short Battle Bow, Req Level 9. No trade demand for low-level bows per guide. Browsing Fara's weapon shop.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_30_38 PM.jpg",
+    "updated_at": "2026-03-08T17:35:31.228Z"
+  },
+  {
+    "id": "skull_casque_coronet_1",
+    "name": "Skull Casque",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+5 to Minimum Damage",
+      "+52% Enhanced Defense",
+      "+9 to Dexterity",
+      "Damage Reduced by 1"
+    ],
+    "notes": "Rare coronet with no +skills, no FCR, no life, no resistances. Useless for all classes.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_45_21 PM.jpg",
+    "updated_at": "2026-03-08T17:45:53.234Z"
+  },
+  {
+    "id": "eagle_stake_scythe_1",
+    "name": "Eagle Stake (Scythe)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+30% Increased Attack Speed",
+      "+18% Enhanced Damage",
+      "+17 to Maximum Damage",
+      "+119 to Attack Rating",
+      "Adds 1-6 Lightning Damage"
+    ],
+    "notes": "Normal-tier polearm base, low req level 26, mediocre affixes. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_45_23 PM.jpg",
+    "updated_at": "2026-03-08T17:46:27.829Z"
+  },
+  {
+    "id": "lizards_mask_of_sorcery_1",
+    "name": "Lizard's Mask of Sorcery",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+15 to Energy",
+      "+4 to Mana"
+    ],
+    "notes": "Low-level magic mask (req lvl 21), weak affixes, no trade value",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_45_25 PM.jpg",
+    "updated_at": "2026-03-08T17:47:03.454Z"
+  },
+  {
+    "id": "eagle_branch_short_battle_bow_1",
+    "name": "Eagle Branch (Short Battle Bow)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+60% Enhanced Damage",
+      "+4 to Minimum Damage",
+      "+74 to Attack Rating",
+      "Adds 5-15 fire damage",
+      "+100 poison damage over 6 seconds"
+    ],
+    "notes": "Normal-tier bow from Fara's shop. No trade demand for low bows.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_57_41 PM.jpg",
+    "updated_at": "2026-03-08T17:58:07.750Z"
+  },
+  {
+    "id": "superior_war_club_1",
+    "name": "Superior War Club",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+14% Enhanced Damage",
+      "+50% Damage to Undead",
+      "Two-Hand Damage: 60-88",
+      "Durability: 34/60",
+      "Required Strength: 124",
+      "Required Level: 25"
+    ],
+    "notes": "Normal-tier base (not Exceptional or Elite). No sockets. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 7_57_53 PM.jpg",
+    "updated_at": "2026-03-08T17:58:38.128Z"
+  },
+  {
+    "id": "glyph_cowl_crown_1",
+    "name": "Glyph Cowl",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "5% Chance to cast level 3 Frost Nova when struck",
+      "5% Bonus to Attack Rating",
+      "+1 to Energy",
+      "+5 to Mana",
+      "Lightning Resist +19%",
+      "Poison Resist +17%",
+      "+5 to Light Radius"
+    ],
+    "notes": "Rare Crown base (Normal tier, 45 def). No +skills, no sockets, no life, no FHR. Weak affixes — not useful for any class. Seen in Fara's shop, not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_15_48 PM.jpg",
+    "updated_at": "2026-03-08T18:16:18.298Z"
+  },
+  {
+    "id": "bitter_thirst_brandistock_1",
+    "name": "Bitter Thirst (Brandistock)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+3 to Minimum Damage",
+      "+59% Damage to Undead",
+      "+30 to Attack Rating against Undead",
+      "+3 to Strength",
+      "Level 1 Charged Strike (36/67 Charges)"
+    ],
+    "notes": "Normal-tier spear base, low req lvl 25, weak affixes. No value for any class.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_16_03 PM.jpg",
+    "updated_at": "2026-03-08T18:16:54.755Z"
+  },
+  {
+    "id": "merciless_claymore_1",
+    "name": "Merciless Claymore",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+92% Enhanced Damage"
+    ],
+    "notes": "Normal-tier two-handed sword base, magic quality. Just ED, no sockets, no skills. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_16_08 PM.jpg",
+    "updated_at": "2026-03-08T18:17:24.216Z"
+  },
+  {
+    "id": "sparkling_ball_1",
+    "name": "Sparkling Ball",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Frozen Orb (Sorceress Only)",
+      "+3 to Thunder Storm (Sorceress Only)",
+      "+28 to Life",
+      "Socketed (2)",
+      "One-Hand Damage: 13 to 32",
+      "Fast Attack Speed"
+    ],
+    "notes": "Magic sorc orb with mismatched skills (Frozen Orb + Thunder Storm don't synergize). Thunder Storm is not a meta skill. Not worth trading.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_19_35 PM.jpg",
+    "updated_at": "2026-03-08T18:20:05.164Z"
+  },
+  {
+    "id": "cinquedeas_warlock_1",
+    "name": "Cinquedeas",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Hex: Siphon (Warlock Only)",
+      "+2 to Engorge (Warlock Only)"
+    ],
+    "notes": "Exceptional tier dagger (not elite) with low Warlock staff mods. No trade demand for non-elite Warlock daggers.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_19_42 PM.jpg",
+    "updated_at": "2026-03-08T18:20:40.304Z"
+  },
+  {
+    "id": "eagle_hew_war_dart_1",
+    "name": "Eagle Hew",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+103 to Attack Rating",
+      "+192% Damage to Undead",
+      "+188 to Attack Rating against Undead",
+      "Adds 1-33 lightning damage",
+      "5% Life stolen per hit"
+    ],
+    "notes": "Unique War Dart (normal-tier base). Low-level unique (req 25), niche undead stats, very low base damage. Vendor trash. Found at Fara's shop in inventory.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 8_36_02 PM.jpg",
+    "updated_at": "2026-03-08T18:36:41.164Z"
+  },
+  {
+    "id": "voulge_eth_1",
+    "name": "Voulge (Ethereal)",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 9 to 31",
+      "Durability: 26 of 26",
+      "Required Strength: 40",
+      "Polearm Class - Normal Attack Speed",
+      "Ethereal (Cannot be Repaired)"
+    ],
+    "notes": "Normal-tier polearm, not elite. Ethereal but worthless — only elite eth polearms (Thresher, Cryptic Axe, Giant Thresher, Colossus Voulge) have trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 08_03_2026 9_03_07 PM.jpg",
+    "updated_at": "2026-03-08T19:03:37.288Z"
+  },
+  {
+    "id": "tigulated_mail_3os_1",
+    "name": "Tigulated Mail",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 183",
+      "Durability: 34 of 36",
+      "Required Strength: 86",
+      "Required Level: 25",
+      "Socketed (3)"
+    ],
+    "notes": "Exceptional-tier armor (gray socketed base). Not elite — no value as runeword base.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 5_21_15 PM.jpg",
+    "updated_at": "2026-03-09T15:21:44.931Z"
+  },
+  {
+    "id": "corruption_talisman_ammy_1",
+    "name": "Corruption Talisman",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Paladin Skill Levels",
+      "+5 to Energy",
+      "Fire Resist +7%",
+      "Level 1 Twister (13/22 Charges)"
+    ],
+    "notes": "Weak rare Paladin amulet. Only +1 skills with poor secondary mods (energy, low single res, useless charges). Needs +2 skills or +1 with FCR/life/multi-res to be tradeable.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 5_21_25 PM.jpg",
+    "updated_at": "2026-03-09T15:22:58.962Z"
+  },
+  {
+    "id": "bitter_pelt_gothic_plate_1",
+    "name": "Bitter Pelt (Gothic Plate)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+53% Enhanced Defense",
+      "Cold Resist +25%",
+      "Fire Resist +17%",
+      "Repairs 1 durability in 20 seconds"
+    ],
+    "notes": "Normal-tier base (Gothic Plate), low defense, weak affixes, no skills/life/sockets. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 5_21_20 PM.jpg",
+    "updated_at": "2026-03-09T15:22:22.113Z"
+  },
+  {
+    "id": "rune_song_blade_talons_1",
+    "name": "Rune Song Blade Talons",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+39% Enhanced Damage",
+      "+6 to Minimum Damage",
+      "+1 to Maximum Damage",
+      "+16 to Attack Rating",
+      "Adds 6-20 fire damage",
+      "+6 poison damage over 2 seconds"
+    ],
+    "notes": "Normal-tier assassin claw from Fara's shop. No +skills, no sockets, low req lvl 18. Useless for Necro/Barb and no trade value for Assassins either — they need elite claws (Suwayyah/Runic Talons) with +trap skills.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 5_32_34 PM.jpg",
+    "updated_at": "2026-03-09T15:33:04.604Z"
+  },
+  {
+    "id": "bastard_sword_of_swiftness_1",
+    "name": "Bastard Sword of Swiftness",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+30% Increased Attack Speed",
+      "Two-Hand Damage: 20-28",
+      "Required Strength: 62",
+      "Required Level: 26",
+      "Sword Class - Very Fast Attack Speed"
+    ],
+    "notes": "Magic Bastard Sword from Fara's shop. Normal-tier base, no skills, no value.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 5_43_57 PM.jpg",
+    "updated_at": "2026-03-09T15:44:24.830Z"
+  },
+  {
+    "id": "sallet_1os_fara_20260309",
+    "name": "Sallet",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 61",
+      "Durability: 14 of 18",
+      "Required Strength: 43",
+      "Required Level: 25",
+      "Socketed (1)"
+    ],
+    "notes": "Gray socketed normal base from Fara's shop. Normal-tier helm (not Exceptional/Elite). Only 1 socket, low defense. Worthless.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 6_18_31 PM.jpg",
+    "updated_at": "2026-03-09T16:19:00.255Z"
+  },
+  {
+    "id": "loath_stinger_fuscina_1",
+    "name": "Loath Stinger (Fuscina)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+38% Enhanced Damage",
+      "+10 to Maximum Damage",
+      "+34 to Attack Rating",
+      "Repairs 1 durability in 33 seconds",
+      "Requirements -20%"
+    ],
+    "notes": "Normal-tier spear base (Fuscina), low req lvl 24, weak affixes, no skills. Found in Fara's shop - not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 9_05_31 PM.jpg",
+    "updated_at": "2026-03-09T19:06:03.690Z"
+  },
+  {
+    "id": "stone_prod_lochaber_axe_1",
+    "name": "Stone Prod (Lochaber Axe)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "10% Chance to cast level 8 Fire Bolt on striking",
+      "Adds 1-12 lightning damage",
+      "Adds 8-21 cold damage",
+      "Fire Resist +7%",
+      "Repairs 1 durability in 33 seconds"
+    ],
+    "notes": "Rare Lochaber Axe (Exceptional polearm, NOT elite). Weak affixes - no ED%, no IAS, no CB, no skills. Found in Fara's shop. No trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 9_06_04 PM.jpg",
+    "updated_at": "2026-03-09T19:06:48.626Z"
+  },
+  {
+    "id": "dread_slayer_war_axe_1",
+    "name": "Dread Slayer (War Axe)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+10% Increased Attack Speed",
+      "+49% Enhanced Damage",
+      "+81 to Attack Rating",
+      "Adds 12-31 cold damage",
+      "6% Mana stolen per hit",
+      "Repairs 1 durability in 33 seconds"
+    ],
+    "notes": "Normal-tier base (War Axe), req lvl 26. Found in Fara's shop. Low base damage, not useful for Necro/Barb or trade.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 9_11_17 PM.jpg",
+    "updated_at": "2026-03-09T19:11:45.032Z"
+  },
+  {
+    "id": "sup_crystalline_globe_eth_1",
+    "name": "Superior Crystalline Globe",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+12% Enhanced Damage",
+      "+2 to Teleport (Sorceress Only)",
+      "+30 to Life",
+      "Ethereal (Cannot be Repaired)",
+      "Socketed (1)",
+      "Fast Attack Speed"
+    ],
+    "notes": "Exceptional-tier sorc orb (not Elite). Ethereal = can't repair, only 1os. Teleport is shoppable from Ormus. No trade demand for Exceptional eth orbs.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 9_11_28 PM.jpg",
+    "updated_at": "2026-03-09T19:12:32.143Z"
+  },
+  {
+    "id": "superior_scimitar_2os_1",
+    "name": "Superior Scimitar",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 2 to 6",
+      "Durability: 24 of 24",
+      "Required Dexterity: 21",
+      "Sword Class - Very Fast Attack Speed",
+      "Increase Maximum Durability 10%",
+      "Socketed (2)"
+    ],
+    "notes": "Normal-tier base sword, worthless. Elite sword bases (Phase Blade, Berserker Axe) are what have trade value.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 9_13_10 PM.jpg",
+    "updated_at": "2026-03-09T19:13:38.397Z"
+  },
+  {
+    "id": "superior_bastard_sword_4os_1",
+    "name": "Superior Bastard Sword",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 20 to 28",
+      "Increase Maximum Durability 10%",
+      "Socketed (4)"
+    ],
+    "notes": "Normal-tier base (not Exceptional or Elite). 4os but worthless — no one makes runewords in Normal bases. Found in Fara's shop, Nightmare Lut Gholein.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 9_18_34 PM.jpg",
+    "updated_at": "2026-03-09T19:19:07.224Z"
+  },
+  {
+    "id": "thresher_4os_noneth_1",
+    "name": "Thresher (4os)",
+    "quality": "normal",
+    "decision": "trade",
+    "affixes": [
+      "Two-Hand Damage: 12-141",
+      "Fast Attack Speed",
+      "Socketed (4)",
+      "Required Level: 53",
+      "Required Dexterity: 118",
+      "Required Strength: 152"
+    ],
+    "notes": "Non-eth 4os Thresher. Elite polearm base, great for Insight (Ral Tir Tal Sol). Non-eth reduces value vs eth version. Worth Lem-Pul on non-ladder. Could also keep for own merc Insight if needed.",
+    "source_screenshot": "Diablo II_ Resurrected 09_03_2026 10_03_07 PM.jpg",
+    "updated_at": "2026-03-09T20:04:34.720Z"
+  },
+  {
+    "id": "insight_thresher_1",
+    "name": "Insight Thresher",
+    "quality": "runeword",
+    "decision": "keep",
+    "affixes": [
+      "Level 14 Meditation Aura When Equipped",
+      "+35% Faster Cast Rate",
+      "+227% Enhanced Damage",
+      "+9 to Minimum Damage",
+      "222% Bonus to Attack Rating",
+      "Adds 5-30 fire damage",
+      "+75 poison damage over 5 seconds",
+      "+2 to Critical Strike",
+      "+5 to all Attributes",
+      "+2 to Mana after each Kill",
+      "23% Better Chance of Getting Magic Items",
+      "Socketed (4)"
+    ],
+    "notes": "Non-eth Thresher base. Mid rolls (227% ED, lvl 14 Meditation). Solid merc weapon for summoner Necro mana sustain. Eth would be an upgrade but this is functional.",
+    "source_screenshot": "Diablo II_ Resurrected 11_03_2026 8_54_46 AM.jpg",
+    "updated_at": "2026-03-11T06:55:31.905Z"
+  },
+  {
+    "id": "dread_spike_scimitar_1",
+    "name": "Dread Spike (Scimitar)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "5% Chance to cast Level 3 Lightning on attack",
+      "+17% Enhanced Damage",
+      "+1 to Maximum Damage",
+      "+16 to Attack Rating"
+    ],
+    "notes": "Low-level rare Scimitar (Normal-tier base). Weak affixes, req lvl 13. Browsing Ormus shop — not worth buying.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 8_32_01 AM.jpg",
+    "updated_at": "2026-03-12T06:32:32.856Z"
+  },
+  {
+    "id": "viper_veil_horned_helm_1",
+    "name": "Viper Veil (Horned Helm)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+1 to Battle Command (Barbarian Only)",
+      "+2 to Increased Speed (Barbarian Only)",
+      "+12% Enhanced Defense",
+      "+17 to Life",
+      "Cold Resist +23%",
+      "Repairs 1 durability in 20 seconds"
+    ],
+    "notes": "Normal-tier barb helm (Horned Helm), not exceptional or elite. Only +1 Battle Command (not Battle Orders), no sockets. Needs 3+ BO with sockets and good mods to be worth keeping. Vendor.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_21_10 AM.jpg",
+    "updated_at": "2026-03-12T07:21:42.252Z"
+  },
+  {
+    "id": "dacian_falx_3os_1",
+    "name": "Dacian Falx",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 26 to 61",
+      "Socketed (3)",
+      "Required Dexterity: 20",
+      "Required Strength: 91",
+      "Required Level: 25",
+      "Sword Class - Normal Attack Speed"
+    ],
+    "notes": "Gray socketed Exceptional two-handed sword. Not elite — no trade value as a runeword base.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_29_14 AM.jpg",
+    "updated_at": "2026-03-12T07:30:16.269Z"
+  },
+  {
+    "id": "razor_bow_1",
+    "name": "Razor Bow",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Two-Hand Damage: 8 to 22",
+      "Required Dexterity: 62",
+      "Required Strength: 25",
+      "Required Level: 21",
+      "Bow Class - Fast Attack Speed"
+    ],
+    "notes": "Plain white normal-tier bow. No sockets, no affixes. Worthless.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_29_10 AM.jpg",
+    "updated_at": "2026-03-12T07:29:37.075Z"
+  },
+  {
+    "id": "compendium_eth_fire_1",
+    "name": "Compendium",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 24",
+      "Chance to Block: 30%",
+      "Adds 5-16 fire damage",
+      "Ethereal (Cannot be Repaired)",
+      "Warlock Only",
+      "Required Strength: 10",
+      "Required Level: 15"
+    ],
+    "notes": "Normal-tier grimoire (Compendium = lowest tier book). Ethereal, low level, weak fire affix. Warlock-only and user doesn't play Warlock. Not elite tier, no trade value. Found while browsing Ormus shop.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_29_23 AM.jpg",
+    "updated_at": "2026-03-12T07:31:05.062Z"
+  },
+  {
+    "id": "aerin_shield_1",
+    "name": "Aerin Shield",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 29",
+      "Chance to Block: 42%",
+      "Durability: 25/50",
+      "Required Strength: 50",
+      "Required Level: 15",
+      "All Resistances +9 (automod)"
+    ],
+    "notes": "Normal-tier Paladin shield with low +9 all res automod, no sockets. Not useful as Spirit base (need elite tier like Sacred Targe with high res and 4os). Vendor.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_30_14 AM.jpg",
+    "updated_at": "2026-03-12T07:31:46.370Z"
+  },
+  {
+    "id": "superior_ancient_armor_1",
+    "name": "Superior Ancient Armor",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 266",
+      "+14% Enhanced Defense",
+      "Durability: 56 of 60",
+      "Required Strength: 100"
+    ],
+    "notes": "Normal-tier base armor (not Exceptional or Elite). Elite version is Sacred Armor. Worthless for runewords despite Superior quality.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_36_32 AM.jpg",
+    "updated_at": "2026-03-12T07:37:14.147Z"
+  },
+  {
+    "id": "crude_naga_1",
+    "name": "Crude Naga",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 12 to 33",
+      "Durability: 4 of 8",
+      "Required Strength: 121",
+      "Required Level: 25",
+      "Axe Class - Fast Attack Speed"
+    ],
+    "notes": "Low quality Exceptional-tier axe (not Elite). No sockets, no affixes. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_36_34 AM.jpg",
+    "updated_at": "2026-03-12T07:37:58.017Z"
+  },
+  {
+    "id": "shivering_razor_bow_of_maiming_1",
+    "name": "Shivering Razor Bow of Maiming",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+3 to Maximum Damage",
+      "Adds 14-41 Cold Damage"
+    ],
+    "notes": "Normal-tier magic bow, req lvl 26. No +skills, weak affixes. Bows have no trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_36_36 AM.jpg",
+    "updated_at": "2026-03-12T07:38:28.621Z"
+  },
+  {
+    "id": "fine_hatchet_magic_1",
+    "name": "Fine Hatchet",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+28% Enhanced Damage",
+      "+31 to Attack Rating"
+    ],
+    "notes": "Normal-tier magic axe, req lvl 19. Weak affixes, no value for any class or trade.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_36_40 AM.jpg",
+    "updated_at": "2026-03-12T07:38:58.510Z"
+  },
+  {
+    "id": "viper_wood_bill_1",
+    "name": "Viper Wood Bill",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+47% Enhanced Damage",
+      "+4 to Maximum Damage",
+      "+144 to Attack Rating",
+      "+7 Poison Damage over 3 seconds"
+    ],
+    "notes": "Normal-tier polearm (Bill), req lvl 25. Rare with weak affixes — no sockets, no skills, no IAS. Not useful for any class. Vendor trash.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_41_00 AM.jpg",
+    "updated_at": "2026-03-12T07:41:41.388Z"
+  },
+  {
+    "id": "storm_mask_wolf_head_1",
+    "name": "Storm Mask (Wolf Head)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+2 to Summoning Skills (Druid Only)",
+      "+10% Faster Hit Recovery",
+      "+2 to Summon Grizzly (Druid Only)",
+      "+1 to Solar Creeper (Druid Only)",
+      "+26% Enhanced Defense",
+      "+7 to Life",
+      "Poison Resist +13%",
+      "12% Chance to cast level 4 Nova when struck"
+    ],
+    "notes": "Normal-tier base (Wolf Head, 15 def). Druid summoning skills, not the desirable elemental (Tornado/Hurricane). No sockets. No trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_50_36 AM.jpg",
+    "updated_at": "2026-03-12T07:51:15.412Z"
+  },
+  {
+    "id": "cuirass_3os_1",
+    "name": "Cuirass",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "Defense: 199",
+      "Durability: 28/50",
+      "Required Strength: 65",
+      "Required Level: 25",
+      "Socketed (3)"
+    ],
+    "notes": "Gray socketed base. Cuirass is Exceptional tier (not Elite). Only elite armors (Archon Plate, Dusk Shroud, Great Hauberk) are worth keeping as runeword bases. Vendor.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_50_39 AM.jpg",
+    "updated_at": "2026-03-12T07:51:55.495Z"
+  },
+  {
+    "id": "beast_stinger_falchion_1",
+    "name": "Beast Stinger (Falchion)",
+    "quality": "rare",
+    "decision": "vendor",
+    "affixes": [
+      "+14% Enhanced Damage",
+      "+3 to Minimum Damage",
+      "+15 to Attack Rating",
+      "+39% Damage to Undead",
+      "+31 to Attack Rating against Undead",
+      "Adds 1-4 Cold Damage",
+      "Poison Resist +5%",
+      "Level 3 Fire Bolt (23/27 Charges)"
+    ],
+    "notes": "Rare Falchion (Normal-tier sword base). Low damage (13-19), req lvl 14. Weak affixes - no skills, no leech, no IAS. Useless for all classes. No trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 9_50_44 AM.jpg",
+    "updated_at": "2026-03-12T07:52:28.318Z"
+  },
+  {
+    "id": "sharp_tusk_sword_of_the_locust_1",
+    "name": "Sharp Tusk Sword of the Locust",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+20% Enhanced Damage",
+      "+20 to Attack Rating",
+      "6% Life Stolen per Hit"
+    ],
+    "notes": "Magic exceptional 2H sword from Ormus shop. Weak affixes, no trade value. Tusk Sword is Exceptional tier (not Elite). Don't buy.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 10_26_19 AM.jpg",
+    "updated_at": "2026-03-12T08:26:54.049Z"
+  },
+  {
+    "id": "storm_lance_lochaber_axe_1",
+    "name": "Storm Lance",
+    "quality": "unique",
+    "decision": "vendor",
+    "affixes": [
+      "+29% Enhanced Damage",
+      "+105% Damage to Undead",
+      "+138 to Attack Rating against Undead",
+      "Adds 1-6 Lightning Damage",
+      "4% Mana Stolen per Hit",
+      "+4 to Mana after each Kill",
+      "Level 3 Bash (6/27 Charges)"
+    ],
+    "notes": "Low-level unique (req lvl 21) on Normal-tier Lochaber Axe base. Worthless for trade. Seen at Ormus shop.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 10_26_21 AM.jpg",
+    "updated_at": "2026-03-12T08:27:36.852Z"
+  },
+  {
+    "id": "superior_crystal_sword_1",
+    "name": "Superior Crystal Sword",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "+7% Enhanced Damage",
+      "+3 to Attack Rating"
+    ],
+    "notes": "Normal-tier base (not Elite). Unsocketed, and high ilvl likely means Larzuk gives 6os not 4os for Spirit. Low ED roll. No value.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 10_26_30 AM.jpg",
+    "updated_at": "2026-03-12T08:28:29.305Z"
+  },
+  {
+    "id": "superior_gladius_1os_1",
+    "name": "Superior Gladius",
+    "quality": "normal",
+    "decision": "vendor",
+    "affixes": [
+      "One-Hand Damage: 8 to 22",
+      "Durability: 26 of 26",
+      "Required Strength: 25",
+      "Required Level: 18",
+      "Sword Class - Fast Attack Speed",
+      "Increase Maximum Durability 12%",
+      "Socketed (1)"
+    ],
+    "notes": "Normal-tier sword base with only 1 socket. No runeword or trade demand.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 10_26_36 AM.jpg",
+    "updated_at": "2026-03-12T08:29:05.960Z"
+  },
+  {
+    "id": "merciless_scythe_of_slaughter_1",
+    "name": "Merciless Scythe of Slaughter",
+    "quality": "magic",
+    "decision": "vendor",
+    "affixes": [
+      "+89% Enhanced Damage",
+      "+15 to Maximum Damage",
+      "Ethereal (Cannot be Repaired)",
+      "Fast Attack Speed",
+      "Two-Hand Damage: 22 to 71"
+    ],
+    "notes": "Normal-tier polearm base (Scythe), magic quality. Ethereal but normal-tier and magic — no value. Elite eth polearms (Thresher, Cryptic Axe) with sockets would be valuable.",
+    "source_screenshot": "Diablo II_ Resurrected 12_03_2026 10_26_45 AM.jpg",
+    "updated_at": "2026-03-12T08:29:41.557Z"
   }
 ]

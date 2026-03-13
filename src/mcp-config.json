@@ -3,6 +3,10 @@
     "d2r": {
       "command": "node",
       "args": ["C:/sandbox/d2r-mcp/src/index.js"]
+    },
+    "traderie": {
+      "type": "sse",
+      "url": "http://192.168.0.120:3099/sse"
     }
   }
 }

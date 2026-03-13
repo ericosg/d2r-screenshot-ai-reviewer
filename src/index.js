@@ -29,7 +29,7 @@ function saveJson(filePath, data) {
 }
 
 function isD2RScreenshot(filename) {
-  return filename.startsWith('Diablo II') && (filename.endsWith('.png') || filename.endsWith('.jpg'));
+  return filename.endsWith('.png') || filename.endsWith('.jpg');
 }
 
 function getScreenshots() {
@@ -110,7 +110,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
           },
           decision: {
             type: 'string',
-            enum: ['keep', 'vendor', 'trade', 'pending'],
+            enum: ['keep', 'vendor', 'trade', 'unsure', 'other'],
             description: 'What to do with this item.',
           },
           notes: { type: 'string', description: 'Any extra notes about the item.' },
